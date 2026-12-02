@@ -1,0 +1,4462 @@
+{
+  "headers": [
+    {
+      "name": "vector",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "A vector owns contiguous elements. Start here when you need a list whose size changes.",
+      "url": "/library/vector#header-vector",
+      "kind": "Header"
+    },
+    {
+      "name": "array",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "An array owns a fixed number of contiguous values with the size encoded in its type.",
+      "url": "/library/array#header-array",
+      "kind": "Header"
+    },
+    {
+      "name": "deque",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "A deque owns an indexed sequence in separate storage blocks, supporting efficient growth at either end.",
+      "url": "/library/deque#header-deque",
+      "kind": "Header"
+    },
+    {
+      "name": "list",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Linked lists own separately stored nodes. They support cheap relinking when you already know the position.",
+      "url": "/library/list#header-list",
+      "kind": "Header"
+    },
+    {
+      "name": "forward_list",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Linked lists own separately stored nodes. They support cheap relinking when you already know the position.",
+      "url": "/library/list#header-forward_list",
+      "kind": "Header"
+    },
+    {
+      "name": "map",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "An ordered map associates keys with values and iterates in key order.",
+      "url": "/library/map#header-map",
+      "kind": "Header"
+    },
+    {
+      "name": "set",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "A set owns keys in sorted order. A multiset permits several equivalent keys.",
+      "url": "/library/set#header-set",
+      "kind": "Header"
+    },
+    {
+      "name": "unordered_map",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Unordered containers group keys by hash for fast average lookup without sorted iteration.",
+      "url": "/library/unordered_map#header-unordered_map",
+      "kind": "Header"
+    },
+    {
+      "name": "unordered_set",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Unordered containers group keys by hash for fast average lookup without sorted iteration.",
+      "url": "/library/unordered_map#header-unordered_set",
+      "kind": "Header"
+    },
+    {
+      "name": "stack",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Adaptors expose a restricted interface over another container to express how values are consumed.",
+      "url": "/library/queue#header-stack",
+      "kind": "Header"
+    },
+    {
+      "name": "queue",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Adaptors expose a restricted interface over another container to express how values are consumed.",
+      "url": "/library/queue#header-queue",
+      "kind": "Header"
+    },
+    {
+      "name": "span",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "A span is a pointer and a count describing someone else\u2019s contiguous elements.",
+      "url": "/library/span#header-span",
+      "kind": "Header"
+    },
+    {
+      "name": "string",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "A string owns character storage and tracks its length. It is the default tool for editable byte-oriented text.",
+      "url": "/library/string#header-string",
+      "kind": "Header"
+    },
+    {
+      "name": "string_view",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "A string_view reads a character range without owning or copying the characters.",
+      "url": "/library/string_view#header-string_view",
+      "kind": "Header"
+    },
+    {
+      "name": "algorithm",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Algorithms express intent over iterator pairs or C++20 ranges, without owning the input.",
+      "url": "/library/algorithm#header-algorithm",
+      "kind": "Header"
+    },
+    {
+      "name": "ranges",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Ranges expose a beginning and end. Views compose lightweight transformations, often evaluated only during iteration.",
+      "url": "/library/ranges#header-ranges",
+      "kind": "Header"
+    },
+    {
+      "name": "iterator",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "An iterator identifies a position; a sentinel marks where traversal ends.",
+      "url": "/library/iterator#header-iterator",
+      "kind": "Header"
+    },
+    {
+      "name": "memory",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Use standard owners to tie dynamic objects to scope and avoid manual delete.",
+      "url": "/library/memory#header-memory",
+      "kind": "Header"
+    },
+    {
+      "name": "memory_resource",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Allocator-aware containers can obtain storage from a caller-selected resource rather than the default heap.",
+      "url": "/library/memory_resource#header-memory_resource",
+      "kind": "Header"
+    },
+    {
+      "name": "scoped_allocator",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Allocator-aware containers can obtain storage from a caller-selected resource rather than the default heap.",
+      "url": "/library/memory_resource#header-scoped_allocator",
+      "kind": "Header"
+    },
+    {
+      "name": "utility",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Utility facilities connect generic code and make transfer or multiple results explicit.",
+      "url": "/library/utility#header-utility",
+      "kind": "Header"
+    },
+    {
+      "name": "initializer_list",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Utility facilities connect generic code and make transfer or multiple results explicit.",
+      "url": "/library/utility#header-initializer_list",
+      "kind": "Header"
+    },
+    {
+      "name": "tuple",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "A tuple holds a fixed heterogeneous sequence: different positions may have different types.",
+      "url": "/library/tuple#header-tuple",
+      "kind": "Header"
+    },
+    {
+      "name": "optional",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Optional models a result that may contain no value, without inventing a sentinel such as -1.",
+      "url": "/library/optional#header-optional",
+      "kind": "Header"
+    },
+    {
+      "name": "variant",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Variant owns one active alternative selected from a compile-time list of types.",
+      "url": "/library/variant#header-variant",
+      "kind": "Header"
+    },
+    {
+      "name": "any",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Any holds one copy-constructible value whose concrete type is discovered at runtime.",
+      "url": "/library/any#header-any",
+      "kind": "Header"
+    },
+    {
+      "name": "functional",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Functional utilities adapt callable objects and provide standard operation objects.",
+      "url": "/library/functional#header-functional",
+      "kind": "Header"
+    },
+    {
+      "name": "type_traits",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Traits query or transform types at compile time. Runtime type information identifies polymorphic dynamic types where needed.",
+      "url": "/library/type_traits#header-type_traits",
+      "kind": "Header"
+    },
+    {
+      "name": "typeinfo",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Traits query or transform types at compile time. Runtime type information identifies polymorphic dynamic types where needed.",
+      "url": "/library/type_traits#header-typeinfo",
+      "kind": "Header"
+    },
+    {
+      "name": "typeindex",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Traits query or transform types at compile time. Runtime type information identifies polymorphic dynamic types where needed.",
+      "url": "/library/type_traits#header-typeindex",
+      "kind": "Header"
+    },
+    {
+      "name": "concepts",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Standard concepts name common type and operation requirements for generic interfaces.",
+      "url": "/library/concepts#header-concepts",
+      "kind": "Header"
+    },
+    {
+      "name": "compare",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Comparison categories represent whether a relation is strong, weak, or only partially ordered.",
+      "url": "/library/compare#header-compare",
+      "kind": "Header"
+    },
+    {
+      "name": "numeric",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Numeric algorithms combine sequences, compute scans, or perform common integer operations.",
+      "url": "/library/numeric#header-numeric",
+      "kind": "Header"
+    },
+    {
+      "name": "numbers",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Numeric algorithms combine sequences, compute scans, or perform common integer operations.",
+      "url": "/library/numeric#header-numbers",
+      "kind": "Header"
+    },
+    {
+      "name": "cmath",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Standard numeric tools cover elementary math, complex arithmetic, and array-oriented numeric expressions.",
+      "url": "/library/cmath#header-cmath",
+      "kind": "Header"
+    },
+    {
+      "name": "complex",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Standard numeric tools cover elementary math, complex arithmetic, and array-oriented numeric expressions.",
+      "url": "/library/cmath#header-complex",
+      "kind": "Header"
+    },
+    {
+      "name": "valarray",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Standard numeric tools cover elementary math, complex arithmetic, and array-oriented numeric expressions.",
+      "url": "/library/cmath#header-valarray",
+      "kind": "Header"
+    },
+    {
+      "name": "random",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "An engine generates pseudo-random bits; a distribution maps them to the values your program needs.",
+      "url": "/library/random#header-random",
+      "kind": "Header"
+    },
+    {
+      "name": "bit",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Use unsigned bit operations and explicit bit sets when you mean flags or object representation.",
+      "url": "/library/bit#header-bit",
+      "kind": "Header"
+    },
+    {
+      "name": "bitset",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Use unsigned bit operations and explicit bit sets when you mean flags or object representation.",
+      "url": "/library/bit#header-bitset",
+      "kind": "Header"
+    },
+    {
+      "name": "limits",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-limits",
+      "kind": "Header"
+    },
+    {
+      "name": "cstdint",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-cstdint",
+      "kind": "Header"
+    },
+    {
+      "name": "climits",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-climits",
+      "kind": "Header"
+    },
+    {
+      "name": "cfloat",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-cfloat",
+      "kind": "Header"
+    },
+    {
+      "name": "cstddef",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-cstddef",
+      "kind": "Header"
+    },
+    {
+      "name": "stdfloat",
+      "since": "C++23",
+      "category": "Numbers",
+      "summary": "Query numeric properties instead of assuming widths, ranges, or floating-point precision.",
+      "url": "/library/limits#header-stdfloat",
+      "kind": "Header"
+    },
+    {
+      "name": "iostream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-iostream",
+      "kind": "Header"
+    },
+    {
+      "name": "istream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-istream",
+      "kind": "Header"
+    },
+    {
+      "name": "ostream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-ostream",
+      "kind": "Header"
+    },
+    {
+      "name": "ios",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-ios",
+      "kind": "Header"
+    },
+    {
+      "name": "iosfwd",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-iosfwd",
+      "kind": "Header"
+    },
+    {
+      "name": "streambuf",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Streams separate formatted input/output from the buffer that transports characters.",
+      "url": "/library/iostream#header-streambuf",
+      "kind": "Header"
+    },
+    {
+      "name": "fstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "File streams close their files when destroyed. Always check opening and every important I/O operation.",
+      "url": "/library/fstream#header-fstream",
+      "kind": "Header"
+    },
+    {
+      "name": "sstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "String streams read/write an owned string buffer. Span streams (C++23) use caller-supplied fixed storage.",
+      "url": "/library/sstream#header-sstream",
+      "kind": "Header"
+    },
+    {
+      "name": "spanstream",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "String streams read/write an owned string buffer. Span streams (C++23) use caller-supplied fixed storage.",
+      "url": "/library/sstream#header-spanstream",
+      "kind": "Header"
+    },
+    {
+      "name": "iomanip",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Manipulators control the formatting state used by stream insertions and extractions.",
+      "url": "/library/iomanip#header-iomanip",
+      "kind": "Header"
+    },
+    {
+      "name": "charconv",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Character conversion functions operate on explicit byte ranges without allocation or locale-dependent syntax.",
+      "url": "/library/charconv#header-charconv",
+      "kind": "Header"
+    },
+    {
+      "name": "format",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Formatting creates text from typed arguments and local format specifications. Printing writes formatted text directly.",
+      "url": "/library/format#header-format",
+      "kind": "Header"
+    },
+    {
+      "name": "print",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Formatting creates text from typed arguments and local format specifications. Printing writes formatted text directly.",
+      "url": "/library/format#header-print",
+      "kind": "Header"
+    },
+    {
+      "name": "filesystem",
+      "since": "C++17",
+      "category": "System",
+      "summary": "A path is a structured name for a filesystem location. Filesystem operations inspect or change the external environment.",
+      "url": "/library/filesystem#header-filesystem",
+      "kind": "Header"
+    },
+    {
+      "name": "chrono",
+      "since": "C++11",
+      "category": "System",
+      "summary": "A duration measures elapsed units; a time_point locates an instant relative to a clock.",
+      "url": "/library/chrono#header-chrono",
+      "kind": "Header"
+    },
+    {
+      "name": "ratio",
+      "since": "C++11",
+      "category": "System",
+      "summary": "A duration measures elapsed units; a time_point locates an instant relative to a clock.",
+      "url": "/library/chrono#header-ratio",
+      "kind": "Header"
+    },
+    {
+      "name": "regex",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Regex matches text against a pattern. Use it for genuine pattern structure, not every string search.",
+      "url": "/library/regex#header-regex",
+      "kind": "Header"
+    },
+    {
+      "name": "locale",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-locale",
+      "kind": "Header"
+    },
+    {
+      "name": "clocale",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-clocale",
+      "kind": "Header"
+    },
+    {
+      "name": "codecvt",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-codecvt",
+      "kind": "Header"
+    },
+    {
+      "name": "cwchar",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-cwchar",
+      "kind": "Header"
+    },
+    {
+      "name": "cwctype",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-cwctype",
+      "kind": "Header"
+    },
+    {
+      "name": "cuchar",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Locales supply cultural formatting/classification rules. Encoding conversion is a separate problem with important limitations.",
+      "url": "/library/locale#header-cuchar",
+      "kind": "Header"
+    },
+    {
+      "name": "thread",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Threads run work concurrently. Correct programs make ownership, synchronization, and termination explicit.",
+      "url": "/library/thread#header-thread",
+      "kind": "Header"
+    },
+    {
+      "name": "stop_token",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Threads run work concurrently. Correct programs make ownership, synchronization, and termination explicit.",
+      "url": "/library/thread#header-stop_token",
+      "kind": "Header"
+    },
+    {
+      "name": "mutex",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "A mutex protects shared state when every conflicting access uses the same synchronization protocol.",
+      "url": "/library/mutex#header-mutex",
+      "kind": "Header"
+    },
+    {
+      "name": "shared_mutex",
+      "since": "C++14",
+      "category": "Concurrency",
+      "summary": "A mutex protects shared state when every conflicting access uses the same synchronization protocol.",
+      "url": "/library/mutex#header-shared_mutex",
+      "kind": "Header"
+    },
+    {
+      "name": "condition_variable",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "A condition variable lets a thread wait until protected shared state satisfies a predicate.",
+      "url": "/library/condition_variable#header-condition_variable",
+      "kind": "Header"
+    },
+    {
+      "name": "atomic",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Atomics avoid data races on individual atomic objects and can establish ordering between threads.",
+      "url": "/library/atomic#header-atomic",
+      "kind": "Header"
+    },
+    {
+      "name": "future",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "A future receives one eventual result or exception from a shared state.",
+      "url": "/library/future#header-future",
+      "kind": "Header"
+    },
+    {
+      "name": "syncstream",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Synchronization tools express coordinated phases, permits, and non-interleaved stream output.",
+      "url": "/library/sync#header-syncstream",
+      "kind": "Header"
+    },
+    {
+      "name": "latch",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Synchronization tools express coordinated phases, permits, and non-interleaved stream output.",
+      "url": "/library/sync#header-latch",
+      "kind": "Header"
+    },
+    {
+      "name": "barrier",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Synchronization tools express coordinated phases, permits, and non-interleaved stream output.",
+      "url": "/library/sync#header-barrier",
+      "kind": "Header"
+    },
+    {
+      "name": "semaphore",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Synchronization tools express coordinated phases, permits, and non-interleaved stream output.",
+      "url": "/library/sync#header-semaphore",
+      "kind": "Header"
+    },
+    {
+      "name": "expected",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Expected returns either a success value or a typed explanation of failure.",
+      "url": "/library/expected#header-expected",
+      "kind": "Header"
+    },
+    {
+      "name": "flat_map",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Flat containers store ordered values in sequence containers for compact storage and fast lookup, trading away node stability.",
+      "url": "/library/flat_map#header-flat_map",
+      "kind": "Header"
+    },
+    {
+      "name": "flat_set",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Flat containers store ordered values in sequence containers for compact storage and fast lookup, trading away node stability.",
+      "url": "/library/flat_map#header-flat_set",
+      "kind": "Header"
+    },
+    {
+      "name": "mdspan",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "An mdspan maps multidimensional indexes onto storage owned elsewhere.",
+      "url": "/library/mdspan#header-mdspan",
+      "kind": "Header"
+    },
+    {
+      "name": "coroutine",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Coroutine support exposes suspended execution state. A C++23 generator packages a coroutine as a sequence.",
+      "url": "/library/coroutine#header-coroutine",
+      "kind": "Header"
+    },
+    {
+      "name": "generator",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Coroutine support exposes suspended execution state. A C++23 generator packages a coroutine as a sequence.",
+      "url": "/library/coroutine#header-generator",
+      "kind": "Header"
+    },
+    {
+      "name": "system_error",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Error codes carry a numeric value with a category that defines its meaning.",
+      "url": "/library/system_error#header-system_error",
+      "kind": "Header"
+    },
+    {
+      "name": "cerrno",
+      "since": "C++98",
+      "category": "System",
+      "summary": "Error codes carry a numeric value with a category that defines its meaning.",
+      "url": "/library/system_error#header-cerrno",
+      "kind": "Header"
+    },
+    {
+      "name": "exception",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "The standard exception hierarchy provides common failure types and tools for carrying exceptions across boundaries.",
+      "url": "/library/exception#header-exception",
+      "kind": "Header"
+    },
+    {
+      "name": "stdexcept",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "The standard exception hierarchy provides common failure types and tools for carrying exceptions across boundaries.",
+      "url": "/library/exception#header-stdexcept",
+      "kind": "Header"
+    },
+    {
+      "name": "new",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "The new header declares allocation failure types and low-level allocation/placement interfaces.",
+      "url": "/library/new#header-new",
+      "kind": "Header"
+    },
+    {
+      "name": "source_location",
+      "since": "C++20",
+      "category": "System",
+      "summary": "Diagnostic facilities capture where a call occurred and, where supported, the active call stack.",
+      "url": "/library/source_location#header-source_location",
+      "kind": "Header"
+    },
+    {
+      "name": "stacktrace",
+      "since": "C++23",
+      "category": "System",
+      "summary": "Diagnostic facilities capture where a call occurred and, where supported, the active call stack.",
+      "url": "/library/source_location#header-stacktrace",
+      "kind": "Header"
+    },
+    {
+      "name": "execution",
+      "since": "C++17",
+      "category": "Algorithms",
+      "summary": "Execution policies let supported algorithms use different sequencing and parallelism rules.",
+      "url": "/library/execution#header-execution",
+      "kind": "Header"
+    },
+    {
+      "name": "version",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "The version header exposes library feature-test macros for precise availability checks.",
+      "url": "/library/version#header-version",
+      "kind": "Header"
+    },
+    {
+      "name": "cassert",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cassert",
+      "kind": "Header"
+    },
+    {
+      "name": "cctype",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cctype",
+      "kind": "Header"
+    },
+    {
+      "name": "cfenv",
+      "since": "C++11",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cfenv",
+      "kind": "Header"
+    },
+    {
+      "name": "cinttypes",
+      "since": "C++11",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cinttypes",
+      "kind": "Header"
+    },
+    {
+      "name": "csetjmp",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-csetjmp",
+      "kind": "Header"
+    },
+    {
+      "name": "csignal",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-csignal",
+      "kind": "Header"
+    },
+    {
+      "name": "cstdarg",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cstdarg",
+      "kind": "Header"
+    },
+    {
+      "name": "cstdio",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cstdio",
+      "kind": "Header"
+    },
+    {
+      "name": "cstdlib",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cstdlib",
+      "kind": "Header"
+    },
+    {
+      "name": "cstring",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-cstring",
+      "kind": "Header"
+    },
+    {
+      "name": "ctime",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C compatibility facilities support existing APIs, low-level operations, and maintenance. Prefer owning C++ types for new application code.",
+      "url": "/library/c-compatibility#header-ctime",
+      "kind": "Header"
+    },
+    {
+      "name": "strstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "The deprecated strstream family is documented for reading old code. Use string streams or span streams in new code.",
+      "url": "/library/legacy#header-strstream",
+      "kind": "Header"
+    }
+  ],
+  "symbols": [
+    {
+      "name": "std::vector<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Construct an empty sequence, a count of elements, a range, or an initializer list.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::push_back",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Append one value; amortized O(1). May allocate and invalidate every saved position.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::emplace_back",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Construct the appended element from arguments. Not automatically faster than push_back.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::at",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Return an element reference; throws std::out_of_range when index >= size().",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::operator[]",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Return an element reference; index must be less than size() in C++20/23.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::reserve",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Ensure capacity for at least n elements without changing size.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::resize",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Change size, constructing or destroying elements.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "vector::erase",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Remove a position or interval, returning the next iterator; shifts later elements.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::erase",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Remove matching values and resize the container; std::erase_if uses a predicate.",
+      "url": "/library/vector#operations-at-a-glance",
+      "header": "vector",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::array<T,N>",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Fixed-size aggregate; initialize with braces. N can be zero.",
+      "url": "/library/array#operations-at-a-glance",
+      "header": "array",
+      "kind": "Symbol"
+    },
+    {
+      "name": "array::fill",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Assign one value to every element, O(N).",
+      "url": "/library/array#operations-at-a-glance",
+      "header": "array",
+      "kind": "Symbol"
+    },
+    {
+      "name": "array::at",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Checked access, throwing std::out_of_range.",
+      "url": "/library/array#operations-at-a-glance",
+      "header": "array",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::get",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Access a compile-time index; the index must be in range.",
+      "url": "/library/array#operations-at-a-glance",
+      "header": "array",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::deque<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Double-ended sequence; unlike vector, elements are not one contiguous allocation.",
+      "url": "/library/deque#operations-at-a-glance",
+      "header": "deque",
+      "kind": "Symbol"
+    },
+    {
+      "name": "deque::push_front",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Prepend a value in constant time.",
+      "url": "/library/deque#operations-at-a-glance",
+      "header": "deque",
+      "kind": "Symbol"
+    },
+    {
+      "name": "deque::push_back",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Append a value in constant time.",
+      "url": "/library/deque#operations-at-a-glance",
+      "header": "deque",
+      "kind": "Symbol"
+    },
+    {
+      "name": "deque::pop_front",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Destroy the first element; requires nonempty.",
+      "url": "/library/deque#operations-at-a-glance",
+      "header": "deque",
+      "kind": "Symbol"
+    },
+    {
+      "name": "deque::at",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Checked O(1) access by index.",
+      "url": "/library/deque#operations-at-a-glance",
+      "header": "deque",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::list<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Doubly linked list; bidirectional iteration and constant-time single-node insertion.",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "list::splice",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Transfer nodes without copying elements; allocator compatibility and overlap restrictions apply.",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "list::sort",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Sort nodes with a strict weak ordering; O(n log n) comparisons.",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::forward_list",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Singly linked list; forward-only traversal and no size() member.",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "forward_list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "forward_list::insert_after",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Insert after an iterator, or after before_begin().",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "forward_list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "forward_list::erase_after",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Erase the element after a valid predecessor; a following element must exist.",
+      "url": "/library/list#operations-at-a-glance",
+      "header": "forward_list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::map<K,V>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Unique keys ordered by Compare; lookup, insertion, and erasure are logarithmic.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::multimap<K,V>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Multiple values per equivalent key; use equal_range for the group.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::find",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Return iterator to a matching key or end() without inserting.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::operator[]",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Return mapped reference, inserting a value-initialized mapped object for an absent key.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::at",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Return mapped reference; throws std::out_of_range if absent.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::try_emplace",
+      "since": "C++17",
+      "category": "Containers",
+      "summary": "Insert only if absent; return iterator and inserted flag.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::insert_or_assign",
+      "since": "C++17",
+      "category": "Containers",
+      "summary": "Insert a new key or replace the mapped value.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "map::contains",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Return whether an equivalent key exists.",
+      "url": "/library/map#operations-at-a-glance",
+      "header": "map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::set<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Unique ordered values with logarithmic key lookup.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::multiset<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Ordered duplicate values.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "set::insert",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Return iterator and inserted flag for a unique-key set.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "set::lower_bound",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "First position whose key is not less than the search key.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "set::erase",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "By key removes all equivalents; by iterator removes one element.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "set::contains",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Test key presence without changing the container.",
+      "url": "/library/set#operations-at-a-glance",
+      "header": "set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unordered_map<K,V>",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Unique keys with mapped values; average O(1), worst-case O(n) lookup.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unordered_multimap",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Duplicate key/value entries.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unordered_set<T>",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Unique values using Hash and KeyEqual.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unordered_multiset",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Duplicate values using hash lookup.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "unordered_map::reserve",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Request enough buckets for a desired element count under the load factor.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "unordered_map::rehash",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Rebuild bucket layout, invalidating iterators.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "unordered_map::find",
+      "since": "C++11",
+      "category": "Containers",
+      "summary": "Find a key without insertion.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "unordered_map::try_emplace",
+      "since": "C++17",
+      "category": "Containers",
+      "summary": "Insert mapped value only if the key is absent.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "unordered_map::contains",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Boolean presence test.",
+      "url": "/library/unordered_map#operations-at-a-glance",
+      "header": "unordered_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stack<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Last-in first-out; top() reads the newest value.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "stack",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::queue<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "First-in first-out; front() reads the oldest value.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "queue",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::priority_queue<T>",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Highest-priority value at top(); by default the largest value.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "queue",
+      "kind": "Symbol"
+    },
+    {
+      "name": "stack::pop",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Destroy top element and return void; requires nonempty.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "stack",
+      "kind": "Symbol"
+    },
+    {
+      "name": "queue::pop",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Destroy front element and return void; requires nonempty.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "queue",
+      "kind": "Symbol"
+    },
+    {
+      "name": "priority_queue::push",
+      "since": "C++98",
+      "category": "Containers",
+      "summary": "Insert and restore heap order; O(log n) comparisons.",
+      "url": "/library/queue#operations-at-a-glance",
+      "header": "queue",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::span<T>",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Dynamic-size view; no ownership or allocation.",
+      "url": "/library/span#operations-at-a-glance",
+      "header": "span",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::span<T,N>",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Fixed-extent view, with N in its type.",
+      "url": "/library/span#operations-at-a-glance",
+      "header": "span",
+      "kind": "Symbol"
+    },
+    {
+      "name": "span::subspan",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Borrow a portion; offset and count must describe an in-range subrange.",
+      "url": "/library/span#operations-at-a-glance",
+      "header": "span",
+      "kind": "Symbol"
+    },
+    {
+      "name": "span::first",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "Borrow a prefix, subject to count <= size().",
+      "url": "/library/span#operations-at-a-glance",
+      "header": "span",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::as_bytes",
+      "since": "C++20",
+      "category": "Containers",
+      "summary": "View object representations as const bytes; as_writable_bytes requires non-const elements.",
+      "url": "/library/span#operations-at-a-glance",
+      "header": "span",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::string",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Alias of basic_string<char>; owns characters and supplies a trailing zero at data()[size()].",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::append",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Append text or a count of characters; can allocate.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::find",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Return the first matching index or string::npos.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::substr",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Return an owning substring; throws if position > size().",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::c_str",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Borrow a zero-terminated pointer; invalidation rules apply.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::starts_with",
+      "since": "C++20",
+      "category": "Text",
+      "summary": "Test a prefix; ends_with tests a suffix.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string::contains",
+      "since": "C++23",
+      "category": "Text",
+      "summary": "Test substring or character presence.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::to_string",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Convert numeric values to an owning string; formatting details vary by edition.",
+      "url": "/library/string#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::string_view",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Borrow text with pointer and size; accepts literals and suitably living strings.",
+      "url": "/library/string_view#operations-at-a-glance",
+      "header": "string_view",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string_view::substr",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Return an O(1) subview; throws if position > size().",
+      "url": "/library/string_view#operations-at-a-glance",
+      "header": "string_view",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string_view::remove_prefix",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Adjust the view only; count must not exceed size().",
+      "url": "/library/string_view#operations-at-a-glance",
+      "header": "string_view",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string_view::find",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Return an index or string_view::npos.",
+      "url": "/library/string_view#operations-at-a-glance",
+      "header": "string_view",
+      "kind": "Symbol"
+    },
+    {
+      "name": "string_view::data",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Return borrowed pointer; it need not address a zero-terminated range.",
+      "url": "/library/string_view#operations-at-a-glance",
+      "header": "string_view",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::find",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Linear search; return end when absent. ranges::find also accepts a projection.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::sort",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "O(n log n) comparisons, random-access iterators, unstable ordering of equivalent elements.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stable_sort",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Preserve relative order of equivalent elements; may allocate.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::lower_bound",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "First not-less position in a suitably partitioned range; sorted input is the common precondition.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::binary_search",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Boolean presence test in a suitably partitioned range.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::transform",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Apply a callable into an output range with enough space.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::copy",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Copy into a valid destination; use copy_backward for suitable overlapping right shifts.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::remove_if",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Move kept elements forward, returning a logical end; does not shrink the container.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unique",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Compact adjacent equivalents; sort first only if changing order is acceptable.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::minmax_element",
+      "since": "C++11",
+      "category": "Algorithms",
+      "summary": "Return iterators to extrema; both end on an empty range.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ranges::sort",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Range/iterator sort with comparator and optional projection.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ranges::count_if",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Count elements for which a predicate is true.",
+      "url": "/library/algorithm#operations-at-a-glance",
+      "header": "algorithm",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ranges::range",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Concept for an object with a valid begin/end interface.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::filter",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Lazy selection using a predicate; does not create a new container.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::transform",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Lazy mapping through a callable.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::iota",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Generate increasing values; bound or limit unbounded ranges before exhaustive use.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::take",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Keep up to a requested number of elements.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::drop",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Skip a prefix.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::views::split",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Produce subranges separated by a delimiter.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ranges::to",
+      "since": "C++23",
+      "category": "Algorithms",
+      "summary": "Materialize a range into a chosen container.",
+      "url": "/library/ranges#operations-at-a-glance",
+      "header": "ranges",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::begin / std::end",
+      "since": "C++11",
+      "category": "Algorithms",
+      "summary": "Obtain range positions, including for built-in arrays.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::next / std::prev",
+      "since": "C++11",
+      "category": "Algorithms",
+      "summary": "Return an advanced iterator; prev requires bidirectional traversal.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::distance",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Count steps; O(1) for random-access pairs and often O(n) otherwise.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::advance",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Modify an iterator by a distance within its valid range.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::back_inserter",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Output iterator that calls push_back on the destination.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::reverse_iterator",
+      "since": "C++98",
+      "category": "Algorithms",
+      "summary": "Traverse backward; base() is one position after the corresponding forward element.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::move_iterator",
+      "since": "C++11",
+      "category": "Algorithms",
+      "summary": "Expose element rvalues to an algorithm, enabling moves.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ranges::subrange",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Package iterator/sentinel positions as a view; lives only as long as storage permits.",
+      "url": "/library/iterator#operations-at-a-glance",
+      "header": "iterator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unique_ptr",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Exclusive ownership; movable, not copyable; optional custom deleter.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::make_unique",
+      "since": "C++14",
+      "category": "Memory",
+      "summary": "Allocate and construct an exclusively owned object.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::shared_ptr",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Reference-counted shared ownership; final owner destroys the object.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::make_shared",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Construct shared ownership, typically combining object/control-block allocation.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::weak_ptr",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Observe shared ownership without keeping the object alive; lock() attempts to obtain an owner.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::allocator",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Allocate raw storage; construction and destruction are separate operations.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::allocator_traits",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Uniform access to allocator operations.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::construct_at",
+      "since": "C++20",
+      "category": "Memory",
+      "summary": "Construct an object in suitably aligned storage; advanced lifetime management.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::destroy_at",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Invoke object destruction without releasing its storage.",
+      "url": "/library/memory#operations-at-a-glance",
+      "header": "memory",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pmr::memory_resource",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Runtime-polymorphic allocation interface; the resource must outlive its users.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "memory_resource",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pmr::monotonic_buffer_resource",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Fast arena-like allocation; individual deallocation does not reclaim storage.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "memory_resource",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pmr::unsynchronized_pool_resource",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Reuse size-class pools without internal synchronization.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "memory_resource",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pmr::synchronized_pool_resource",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Pool resource with synchronization for concurrent resource access.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "memory_resource",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pmr::polymorphic_allocator",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Allocator that forwards to a memory_resource.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "memory_resource",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::scoped_allocator_adaptor",
+      "since": "C++11",
+      "category": "Memory",
+      "summary": "Propagate allocator state into nested allocator-aware elements.",
+      "url": "/library/memory_resource#operations-at-a-glance",
+      "header": "scoped_allocator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::pair",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Two named positions: first and second; usable with structured bindings.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::move",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Cast to an rvalue reference to permit resource transfer; does not move by itself.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::forward",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Preserve a deduced argument value category in a forwarding context.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::exchange",
+      "since": "C++14",
+      "category": "Utilities",
+      "summary": "Replace an object\u2019s value and return its old value.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::swap",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Exchange values; cost and exception behavior depend on their type.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::as_const",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "View an lvalue as const without copying.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::in_range",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Check whether an integer value fits a target integer type.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "utility",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::initializer_list",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Borrow a compiler-managed const array used by list initialization.",
+      "url": "/library/utility#operations-at-a-glance",
+      "header": "initializer_list",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::tuple<Ts...>",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Store a fixed collection of independently typed values.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::make_tuple",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Construct a tuple of decayed values, with special handling for reference_wrapper.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::tie",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Create a tuple of lvalue references for assignment or comparison.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::get<I>",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Access one position; get<T> requires T to occur exactly once.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::apply",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Invoke a callable with tuple elements as arguments.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::tuple_cat",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Concatenate tuple-like input into a tuple.",
+      "url": "/library/tuple#operations-at-a-glance",
+      "header": "tuple",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::optional<T>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Either an engaged T stored inside the optional or an empty state.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::nullopt",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Explicit empty-state token.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::has_value",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Return whether a value exists; operator bool does the same.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::value",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Return a reference to the value; throws bad_optional_access if empty.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::operator*",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Unchecked access; requires an engaged optional.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::value_or",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Return a copy/move of the contained value or a converted fallback.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::reset",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Destroy any contained value, leaving empty.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "optional::transform",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Map a present value; and_then chains operations returning optionals.",
+      "url": "/library/optional#operations-at-a-glance",
+      "header": "optional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::variant<Ts...>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Type-safe union; default construction initializes its first alternative when possible.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::visit",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Invoke a visitor valid for every relevant alternative combination.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::get<T>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Access a unique alternative type; throws bad_variant_access if inactive.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::get_if<T>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Pointer access returning nullptr if the alternative is inactive.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::holds_alternative<T>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Test which unique type is active.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::monostate",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Empty value useful as the first alternative.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "variant::emplace",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Replace the active alternative; exceptions can leave a valueless state.",
+      "url": "/library/variant#operations-at-a-glance",
+      "header": "variant",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::any",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Owning, type-erased container for a copyable value.",
+      "url": "/library/any#operations-at-a-glance",
+      "header": "any",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::any_cast<T>",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Value/reference form requires exact stored type and throws bad_any_cast on mismatch.",
+      "url": "/library/any#operations-at-a-glance",
+      "header": "any",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::any_cast<T>(&value)",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Pointer form returns nullptr on mismatch instead of throwing.",
+      "url": "/library/any#operations-at-a-glance",
+      "header": "any",
+      "kind": "Symbol"
+    },
+    {
+      "name": "any::type",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Inspect the stored type_info, or typeid(void) when empty.",
+      "url": "/library/any#operations-at-a-glance",
+      "header": "any",
+      "kind": "Symbol"
+    },
+    {
+      "name": "any::reset",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Destroy stored value and become empty.",
+      "url": "/library/any#operations-at-a-glance",
+      "header": "any",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::function",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Owning type-erased wrapper for a copyable callable with a given signature.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::invoke",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Call a function, functor, or member pointer using uniform syntax.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::reference_wrapper",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Copyable wrapper that borrows an object; std::ref/cref build it.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::bind_front",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Bind leading arguments while preserving call semantics.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mem_fn",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Turn a member pointer into a callable adapter.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::hash",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Hash functor used by unordered containers; not cryptographic.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::less",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Comparison function object; transparent std::less<> is available since C++14.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::move_only_function",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Owning type-erased wrapper that can store a move-only callable.",
+      "url": "/library/functional#operations-at-a-glance",
+      "header": "functional",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::is_same_v",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "True when two types are identical; _v is the C++17 value shorthand.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::remove_cvref_t",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Strip top-level const/volatile and reference.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::is_integral",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Check whether a type is an integral type, including bool and character types.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::is_trivially_copyable",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Query a property relevant to representation copying.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::enable_if",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Enable a template type only when a condition holds; often replaced by concepts.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::is_constant_evaluated",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Ask whether evaluation occurs in a manifestly constant-evaluated context.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "type_traits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::type_info",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Descriptor returned by typeid; name() spelling is implementation-defined.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "typeinfo",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::type_index",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Copyable comparable/hashable wrapper around type_info.",
+      "url": "/library/type_traits#operations-at-a-glance",
+      "header": "typeindex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::same_as",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Exact type identity constraint.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::convertible_to",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Implicit and explicit conversion syntax plus semantic equality requirements.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::integral",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Integral-type constraint; signed_integral and unsigned_integral refine it.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::floating_point",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Floating-point type constraint.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::regular",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Copyability, default initialization, equality, and regular-value semantics.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::invocable",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Whether a callable can be invoked with given arguments.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::predicate",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Callable returning a boolean-testable result with additional semantic requirements.",
+      "url": "/library/concepts#operations-at-a-glance",
+      "header": "concepts",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::strong_ordering",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Less, equal, or greater with substitutability semantics.",
+      "url": "/library/compare#operations-at-a-glance",
+      "header": "compare",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::weak_ordering",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Less, equivalent, or greater; equivalent values need not be substitutable.",
+      "url": "/library/compare#operations-at-a-glance",
+      "header": "compare",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::partial_ordering",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Adds unordered, as can occur for floating-point NaN.",
+      "url": "/library/compare#operations-at-a-glance",
+      "header": "compare",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::is_lt",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Test a comparison result against zero; related helpers include is_eq and is_gteq.",
+      "url": "/library/compare#operations-at-a-glance",
+      "header": "compare",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::compare_three_way",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Callable implementing <=> on supported operands.",
+      "url": "/library/compare#operations-at-a-glance",
+      "header": "compare",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::accumulate",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Left-to-right accumulation from an initial value; accumulator type comes from that value.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::reduce",
+      "since": "C++17",
+      "category": "Numbers",
+      "summary": "Reduction permitting reassociation; floating-point results may differ from accumulate.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::inner_product",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Combine paired sequences and accumulate products; second range must be long enough.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::iota",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Fill an existing range with increasing values.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::gcd",
+      "since": "C++17",
+      "category": "Numbers",
+      "summary": "Greatest common divisor of integer magnitudes; representability requirements apply.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::lcm",
+      "since": "C++17",
+      "category": "Numbers",
+      "summary": "Least common multiple; result must fit its result type.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::midpoint",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Midpoint with overflow avoidance; pointer form requires one array.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::inclusive_scan",
+      "since": "C++17",
+      "category": "Numbers",
+      "summary": "Output running inclusive totals; exclusive_scan omits the current input.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numeric",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::numbers::pi_v",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Typed mathematical constant; related constants include e_v and sqrt2_v.",
+      "url": "/library/numeric#operations-at-a-glance",
+      "header": "numbers",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::sqrt",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Square root; negative real input produces a domain error under the implementation\u2019s math handling.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::abs",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Magnitude; signed minimum has no representable positive result in the same signed type.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::hypot",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Compute Euclidean magnitude with better overflow/underflow handling than naive squares.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::isfinite",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Test whether a floating-point number is finite.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::floor / std::ceil",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Round downward/upward to an integral-valued floating-point result.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::sin / std::cos",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Trigonometric functions accepting radians.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "cmath",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::complex<T>",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Complex value with real and imaginary components.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "complex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::conj",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Complex conjugate; norm returns squared magnitude.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "complex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::valarray<T>",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Numeric array with element-wise operations and slice facilities.",
+      "url": "/library/cmath#operations-at-a-glance",
+      "header": "valarray",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mt19937",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Deterministic Mersenne Twister engine for simulation/testing, not security.",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::random_device",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Entropy source; quality and whether it is nondeterministic are implementation-dependent.",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::uniform_int_distribution",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Unbiased integer sampling over a closed interval [a,b].",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::uniform_real_distribution",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Real sampling conventionally on [a,b), subject to implementation rounding concerns.",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::normal_distribution",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Gaussian samples parameterized by mean and positive standard deviation.",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::seed_seq",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Mix a sequence of seed integers into engine initialization.",
+      "url": "/library/random#operations-at-a-glance",
+      "header": "random",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::popcount",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Count set bits of an unsigned integer.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::countl_zero",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Count leading zero bits, including all bits for zero.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::rotl / std::rotr",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Rotate unsigned bits instead of shifting them out.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::has_single_bit",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Test whether an unsigned value is a power of two.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::bit_cast",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Copy representation between suitable equally sized trivially copyable types.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::byteswap",
+      "since": "C++23",
+      "category": "Numbers",
+      "summary": "Reverse integer byte order for supported integral types.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::endian",
+      "since": "C++20",
+      "category": "Numbers",
+      "summary": "Describe native byte order; do not assume every target is little-endian.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bit",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::bitset<N>",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Fixed compile-time number of bits with test/set/reset and bitwise operations.",
+      "url": "/library/bit#operations-at-a-glance",
+      "header": "bitset",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::numeric_limits<T>",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Properties such as min(), max(), lowest(), digits, epsilon(), and is_iec559.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "limits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::int32_t",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Optional exact-width signed integer; uint32_t is the unsigned counterpart.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "cstdint",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::int_least32_t",
+      "since": "C++11",
+      "category": "Numbers",
+      "summary": "Integer type with at least the requested width.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "cstdint",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::size_t",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Unsigned result type of sizeof; not a universal replacement for every integer.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "cstddef",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ptrdiff_t",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Signed result type for representable pointer differences within an array.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "cstddef",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::byte",
+      "since": "C++17",
+      "category": "Numbers",
+      "summary": "Byte representation enum with bitwise operations, not a character or arithmetic integer.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "cstddef",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::float32_t",
+      "since": "C++23",
+      "category": "Numbers",
+      "summary": "Optional extended floating-point alias when the implementation supports it.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "stdfloat",
+      "kind": "Symbol"
+    },
+    {
+      "name": "CHAR_BIT",
+      "since": "C++98",
+      "category": "Numbers",
+      "summary": "Bits per byte from climits; at least 8, not universally 8.",
+      "url": "/library/limits#operations-at-a-glance",
+      "header": "climits",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::cin",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Standard input stream; test its state after extraction.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "iostream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::cout / std::cerr",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Standard output and error streams; cerr is normally unit-buffered.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "iostream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::getline",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Read through a delimiter, discarding it; string overload is declared in string.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "string",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::basic_istream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Input extraction, read(), gcount(), and stream-state operations.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "istream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::basic_ostream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Output insertion, write(), put(), and flush().",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "ostream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ios_base",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Formatting flags, open modes, and stream state definitions.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "ios",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::streambuf",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Buffer abstraction for custom stream transport; not ordinary application parsing.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "streambuf",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ws",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Consume leading whitespace; useful before getline after formatted extraction.",
+      "url": "/library/iostream#operations-at-a-glance",
+      "header": "iostream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ifstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Input file stream; construct from a path and optional open mode.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ofstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Output file stream; normal output opening truncates an existing file.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::fstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Combined input/output stream; mode and positioning rules matter.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ios::binary",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Disable text-mode translation where the platform distinguishes it.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ios::app",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Seek to end before each write; ate initially seeks to end once.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "fstream::close",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Close explicitly so a failure can be checked before destruction.",
+      "url": "/library/fstream#operations-at-a-glance",
+      "header": "fstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::istringstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Formatted input from a string buffer.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "sstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ostringstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Formatted output accumulating an owned string.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "sstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stringstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Combined input/output over an owned string buffer.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "sstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ispanstream",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Read from borrowed contiguous character storage.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "spanstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ospanstream",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Write into borrowed fixed-capacity storage; overflow sets failure state.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "spanstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::spanstream",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Combined I/O on borrowed span storage.",
+      "url": "/library/sstream#operations-at-a-glance",
+      "header": "spanstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::setw",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Set field width for the next formatted operation that uses and resets it.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::setfill",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Set the persistent padding character.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::setprecision",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Set significant digits by default, or digits after decimal with fixed.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::fixed / std::scientific",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Select floating-point formatting style.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::boolalpha",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Use true/false instead of 1/0 for bool formatting/parsing.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::quoted",
+      "since": "C++14",
+      "category": "Input & output",
+      "summary": "Insert/extract quoted strings with escape handling.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::get_time / std::put_time",
+      "since": "C++11",
+      "category": "Input & output",
+      "summary": "Parse/format std::tm using locale-aware format strings.",
+      "url": "/library/iomanip#operations-at-a-glance",
+      "header": "iomanip",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::from_chars",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Parse [first,last) into a number, returning {ptr,ec}; does not skip whitespace.",
+      "url": "/library/charconv#operations-at-a-glance",
+      "header": "charconv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::to_chars",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Format into [first,last), returning {ptr,ec}; does not append a zero terminator.",
+      "url": "/library/charconv#operations-at-a-glance",
+      "header": "charconv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chars_format",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "Floating conversion styles: general, scientific, fixed, and hex.",
+      "url": "/library/charconv#operations-at-a-glance",
+      "header": "charconv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::from_chars_result",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "ptr points to the first unparsed byte; ec indicates invalid input or range failure.",
+      "url": "/library/charconv#operations-at-a-glance",
+      "header": "charconv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::to_chars_result",
+      "since": "C++17",
+      "category": "Text",
+      "summary": "ptr ends the written range on success; check ec before reading the result.",
+      "url": "/library/charconv#operations-at-a-glance",
+      "header": "charconv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::format",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Return an owning string using a checked format string and typed arguments.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "format",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::format_to",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Write through an output iterator; the destination must accept the output.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "format",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::format_to_n",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Limit written characters and report full formatted size.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "format",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::vformat",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Use a runtime format string with a suitable format-argument store.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "format",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::formatter",
+      "since": "C++20",
+      "category": "Input & output",
+      "summary": "Customization interface for formatting user types.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "format",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::print",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Write formatted output; overloads target stdout or FILE*.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "print",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::println",
+      "since": "C++23",
+      "category": "Input & output",
+      "summary": "Write formatted output followed by a newline.",
+      "url": "/library/format#operations-at-a-glance",
+      "header": "print",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::filesystem::path",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Own path text with platform-specific native encoding and path decomposition.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::exists",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Query existence; overload with error_code avoids ordinary filesystem_error reporting.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::directory_iterator",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Traverse one directory; order is unspecified.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::recursive_directory_iterator",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Traverse a directory tree subject to options and error handling.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::create_directories",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Create missing parent directories; return whether creation occurred.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::file_size",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Return byte size for a suitable file; errors must be handled.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "filesystem::remove",
+      "since": "C++17",
+      "category": "System",
+      "summary": "Remove one file or empty directory; remove_all recursively removes a tree.",
+      "url": "/library/filesystem#operations-at-a-glance",
+      "header": "filesystem",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::duration",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Count paired with a compile-time tick period.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::duration_cast",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Explicit conversion between duration units; integral conversions truncate.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::steady_clock",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Monotonic clock suitable for measuring intervals.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::system_clock",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Wall-clock time that can be adjusted; use for civil timestamps.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::year_month_day",
+      "since": "C++20",
+      "category": "System",
+      "summary": "Civil calendar value; check ok() before treating fields as a valid date.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::sys_days",
+      "since": "C++20",
+      "category": "System",
+      "summary": "Day-resolution system-clock time point.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::chrono::zoned_time",
+      "since": "C++20",
+      "category": "System",
+      "summary": "Time point associated with a time zone; requires library/time-zone data support.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "chrono",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ratio",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Compile-time rational numbers used to express periods.",
+      "url": "/library/chrono#operations-at-a-glance",
+      "header": "ratio",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::regex",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Compiled regular expression; default grammar is ECMAScript.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::regex_match",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Require the entire input range to match.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::regex_search",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Find a matching subrange.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::smatch",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Match results borrowing positions from a std::string.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::regex_replace",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Create replacement text with grammar-specific capture substitution.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::sregex_iterator",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Iterate non-overlapping matches over living string storage.",
+      "url": "/library/regex#operations-at-a-glance",
+      "header": "regex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::locale",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Collection of facets; the classic locale provides stable baseline behavior.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "locale",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::use_facet",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Access a facet from a locale, throwing bad_cast if unavailable.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "locale",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ctype",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locale facet for classification and case conversion.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "locale",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::num_get / std::num_put",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Locale-sensitive numeric parsing and formatting facets.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "locale",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::setlocale",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Change/query the C locale; global effects require caution.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "clocale",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mbrtowc",
+      "since": "C++98",
+      "category": "Text",
+      "summary": "Stateful multibyte-to-wide conversion using the current C locale.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "cwchar",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mbrtoc16",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Stateful multibyte-to-UTF-16 conversion; result codes need careful handling.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "cuchar",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::codecvt_utf8",
+      "since": "C++11",
+      "category": "Text",
+      "summary": "Legacy conversion facet, deprecated since C++17; avoid in new designs.",
+      "url": "/library/locale#operations-at-a-glance",
+      "header": "codecvt",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::thread",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Start a thread; destruction while joinable calls terminate.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "thread",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::jthread",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Joining thread that requests stop and joins in its destructor.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "thread",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::thread::join",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Wait for completion; successful join synchronizes with thread completion.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "thread",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::this_thread::sleep_for",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Request a delay; actual delay can be longer.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "thread",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stop_token",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Observe a cooperative stop request.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "stop_token",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stop_source",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Issue a stop request; it does not forcibly kill a thread.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "stop_token",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stop_callback",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Register a callback invoked as part of stop request handling.",
+      "url": "/library/thread#operations-at-a-glance",
+      "header": "stop_token",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mutex",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Exclusive mutual exclusion; do not recursively lock the same mutex.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::lock_guard",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Acquire at construction and release at destruction.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unique_lock",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Movable flexible lock supporting unlock/relock and condition-variable waits.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::scoped_lock",
+      "since": "C++17",
+      "category": "Concurrency",
+      "summary": "RAII lock for one or several mutexes, using deadlock-avoidance locking.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::shared_mutex",
+      "since": "C++17",
+      "category": "Concurrency",
+      "summary": "Shared reader and exclusive writer ownership.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "shared_mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::shared_timed_mutex",
+      "since": "C++14",
+      "category": "Concurrency",
+      "summary": "Shared mutex with timed acquisition.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "shared_mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::shared_lock",
+      "since": "C++14",
+      "category": "Concurrency",
+      "summary": "RAII wrapper for shared ownership.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "shared_mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::call_once",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Run initialization once for a given once_flag, retrying after a throwing invocation.",
+      "url": "/library/mutex#operations-at-a-glance",
+      "header": "mutex",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::condition_variable",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Wait with unique_lock<mutex>; atomically unlock during wait and relock before returning.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "condition_variable::wait",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Use the predicate overload to handle spurious wakeups and already-true state.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "condition_variable::wait_for",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Wait up to a relative duration; predicate overload reports whether condition became true.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "condition_variable::notify_one",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Wake one waiting thread; it does not store a notification for future waiters.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "condition_variable::notify_all",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Wake all waiters, which must each recheck the predicate.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::condition_variable_any",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Generalized lock support; C++20 includes stop-token-aware waiting forms.",
+      "url": "/library/condition_variable#operations-at-a-glance",
+      "header": "condition_variable",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::atomic<T>",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Atomic value for supported types; not necessarily lock-free.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "atomic::load / atomic::store",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Read/write with a specified memory order; default sequential consistency.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "atomic::fetch_add",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Atomic arithmetic returning the previous value for supported specializations.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "atomic::compare_exchange_weak",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Conditional update that can fail spuriously; usually used in a retry loop.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "atomic::compare_exchange_strong",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Conditional update without spurious failure; updates expected on failure.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::atomic_ref",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Atomic access to an existing suitably aligned object with strict lifetime/access requirements.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "atomic::wait",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Wait while the atomic value equals the supplied value; notify_one/all wake waiters.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::atomic_flag",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Atomic flag guaranteed lock-free; useful for low-level synchronization primitives.",
+      "url": "/library/atomic#operations-at-a-glance",
+      "header": "atomic",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::async",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Launch a callable according to an execution policy, returning a future.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::launch::async",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Require asynchronous execution rather than allowing deferred evaluation.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::future<T>",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Move-only handle; get() waits and consumes its result.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::shared_future<T>",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Copyable handle supporting repeated observation of a shared result.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::promise<T>",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Producer side for setting a value or exception once.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::packaged_task",
+      "since": "C++11",
+      "category": "Concurrency",
+      "summary": "Callable wrapper that stores its result/exception in an associated shared state.",
+      "url": "/library/future#operations-at-a-glance",
+      "header": "future",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::osyncstream",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Buffer output and emit it as a coordinated chunk to a wrapped stream.",
+      "url": "/library/sync#operations-at-a-glance",
+      "header": "syncstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::latch",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "One-shot countdown synchronization; wait until count reaches zero.",
+      "url": "/library/sync#operations-at-a-glance",
+      "header": "latch",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::barrier",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Reusable phase synchronization with optional completion function.",
+      "url": "/library/sync#operations-at-a-glance",
+      "header": "barrier",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::counting_semaphore",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Bounded permit count; acquire waits and release returns permits.",
+      "url": "/library/sync#operations-at-a-glance",
+      "header": "semaphore",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::binary_semaphore",
+      "since": "C++20",
+      "category": "Concurrency",
+      "summary": "Semaphore with at least one supported permit; unlike a mutex, release need not be by the acquiring thread.",
+      "url": "/library/sync#operations-at-a-glance",
+      "header": "semaphore",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::expected<T,E>",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Own either T or E; expected<void,E> represents success without a value.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::unexpected<E>",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Explicitly construct the error alternative.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "expected::has_value",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Whether success is active; operator bool has the same meaning.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "expected::value",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Return success or throw bad_expected_access carrying the error.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "expected::error",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Access E; requires an active error.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "expected::and_then",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Chain success-returning expected operations; the monadic additions need __cpp_lib_expected >= 202211L.",
+      "url": "/library/expected#operations-at-a-glance",
+      "header": "expected",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::flat_map<K,V>",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Ordered unique keys, usually in separate key and mapped-value vectors.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::flat_multimap<K,V>",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Ordered duplicate keys with mapped values.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::flat_set<K>",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Ordered unique keys in a sequence container.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::flat_multiset<K>",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Ordered duplicate values in a sequence container.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_set",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::sorted_unique",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Tag asserting already-sorted unique input; the precondition must be true.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "flat_map::find",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Logarithmic comparisons; returned iterator may be a proxy-based iterator.",
+      "url": "/library/flat_map#operations-at-a-glance",
+      "header": "flat_map",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::mdspan",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "View parameterized by element type, extents, layout mapping, and accessor.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::extents",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Mix static extents and dynamic_extent dimensions in a type.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::dextents",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Alias for a chosen rank with all dimensions dynamic.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::layout_right",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Rightmost index varies fastest; common row-major layout.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::layout_left",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Leftmost index varies fastest; common column-major layout.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::layout_stride",
+      "since": "C++23",
+      "category": "Containers",
+      "summary": "Explicit strided layout subject to mapping preconditions.",
+      "url": "/library/mdspan#operations-at-a-glance",
+      "header": "mdspan",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::coroutine_handle",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Non-owning handle to a coroutine frame; resume/destroy require valid states.",
+      "url": "/library/coroutine#operations-at-a-glance",
+      "header": "coroutine",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::coroutine_traits",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Find the promise type associated with a coroutine return type.",
+      "url": "/library/coroutine#operations-at-a-glance",
+      "header": "coroutine",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::suspend_always",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Awaitable that always suspends.",
+      "url": "/library/coroutine#operations-at-a-glance",
+      "header": "coroutine",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::suspend_never",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "Awaitable that never suspends.",
+      "url": "/library/coroutine#operations-at-a-glance",
+      "header": "coroutine",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::generator",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "Owning synchronous sequence coroutine using co_yield; not an asynchronous task abstraction.",
+      "url": "/library/coroutine#operations-at-a-glance",
+      "header": "generator",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::error_code",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Value plus error_category, typically for operating-system/library errors.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "system_error",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::error_condition",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Portable condition used to compare category-specific failures.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "system_error",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::errc",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Portable enumeration including invalid_argument and result_out_of_range.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "system_error",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::make_error_code",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Construct an error code from supported error enumerations.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "system_error",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::system_error",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Exception carrying an error_code and explanatory text.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "system_error",
+      "kind": "Symbol"
+    },
+    {
+      "name": "errno",
+      "since": "C++11",
+      "category": "System",
+      "summary": "Macro accessing error state; inspect only after an operation documented to signal failure through errno.",
+      "url": "/library/system_error#operations-at-a-glance",
+      "header": "cerrno",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::exception",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Base interface with virtual what() diagnostic text.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::logic_error",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Base for contract/design error categories such as invalid_argument and out_of_range.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "stdexcept",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::runtime_error",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Base for runtime failure categories such as overflow_error.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "stdexcept",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::exception_ptr",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Copyable handle retaining an exception object.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::current_exception",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Capture the currently handled exception.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::rethrow_exception",
+      "since": "C++11",
+      "category": "Utilities",
+      "summary": "Throw a retained exception through an exception_ptr.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::terminate",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "End execution when exception handling cannot continue; a terminate handler must not return.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::uncaught_exceptions",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Count exceptions currently propagating on the current thread.",
+      "url": "/library/exception#operations-at-a-glance",
+      "header": "exception",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::bad_alloc",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Exception reporting allocation failure from throwing allocation functions.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::nothrow",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Request a non-throwing allocation-function overload; allocation failure returns nullptr.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::align_val_t",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Tag for over-aligned allocation overloads.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::launder",
+      "since": "C++17",
+      "category": "Memory",
+      "summary": "Obtain a usable pointer in specific object-replacement cases; not general aliasing repair.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "operator new",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Acquire suitably aligned storage; a new-expression also constructs an object.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "placement new",
+      "since": "C++98",
+      "category": "Memory",
+      "summary": "Construct in caller-provided suitable storage without allocating that storage.",
+      "url": "/library/new#operations-at-a-glance",
+      "header": "new",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::source_location",
+      "since": "C++20",
+      "category": "System",
+      "summary": "File, line, column, and function information.",
+      "url": "/library/source_location#operations-at-a-glance",
+      "header": "source_location",
+      "kind": "Symbol"
+    },
+    {
+      "name": "source_location::current",
+      "since": "C++20",
+      "category": "System",
+      "summary": "Capture the invocation location; default arguments preserve the caller location.",
+      "url": "/library/source_location#operations-at-a-glance",
+      "header": "source_location",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stacktrace",
+      "since": "C++23",
+      "category": "System",
+      "summary": "Owning representation of stack frames, with implementation-dependent availability/detail.",
+      "url": "/library/source_location#operations-at-a-glance",
+      "header": "stacktrace",
+      "kind": "Symbol"
+    },
+    {
+      "name": "stacktrace::current",
+      "since": "C++23",
+      "category": "System",
+      "summary": "Capture current stack, optionally skipping/limiting frames.",
+      "url": "/library/source_location#operations-at-a-glance",
+      "header": "stacktrace",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::stacktrace_entry",
+      "since": "C++23",
+      "category": "System",
+      "summary": "One stack frame; symbol/file information may be unavailable.",
+      "url": "/library/source_location#operations-at-a-glance",
+      "header": "stacktrace",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::execution::seq",
+      "since": "C++17",
+      "category": "Algorithms",
+      "summary": "Execution-policy form with sequenced element access.",
+      "url": "/library/execution#operations-at-a-glance",
+      "header": "execution",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::execution::par",
+      "since": "C++17",
+      "category": "Algorithms",
+      "summary": "Permit parallel invocations on multiple threads.",
+      "url": "/library/execution#operations-at-a-glance",
+      "header": "execution",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::execution::par_unseq",
+      "since": "C++17",
+      "category": "Algorithms",
+      "summary": "Permit parallel and unsequenced invocations.",
+      "url": "/library/execution#operations-at-a-glance",
+      "header": "execution",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::execution::unseq",
+      "since": "C++20",
+      "category": "Algorithms",
+      "summary": "Permit unsequenced/vectorized invocation within the policy\u2019s rules.",
+      "url": "/library/execution#operations-at-a-glance",
+      "header": "execution",
+      "kind": "Symbol"
+    },
+    {
+      "name": "__cplusplus",
+      "since": "C++98",
+      "category": "Utilities",
+      "summary": "Language edition value: 202002L for C++20 and 202302L for C++23.",
+      "url": "/library/version#operations-at-a-glance",
+      "header": "version",
+      "kind": "Symbol"
+    },
+    {
+      "name": "__cpp_lib_span",
+      "since": "C++20",
+      "category": "Utilities",
+      "summary": "At least 202002L for the original C++20 span facility.",
+      "url": "/library/version#operations-at-a-glance",
+      "header": "version",
+      "kind": "Symbol"
+    },
+    {
+      "name": "__cpp_lib_expected",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "At least 202202L for expected; 202211L adds monadic operations.",
+      "url": "/library/version#operations-at-a-glance",
+      "header": "version",
+      "kind": "Symbol"
+    },
+    {
+      "name": "__cpp_lib_print",
+      "since": "C++23",
+      "category": "Utilities",
+      "summary": "At least 202207L for the original printing facility.",
+      "url": "/library/version#operations-at-a-glance",
+      "header": "version",
+      "kind": "Symbol"
+    },
+    {
+      "name": "__has_include",
+      "since": "C++17",
+      "category": "Utilities",
+      "summary": "Preprocessor operator for testing whether a header can be included; not proof of full implementation.",
+      "url": "/library/version#operations-at-a-glance",
+      "header": "version",
+      "kind": "Symbol"
+    },
+    {
+      "name": "assert",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Macro checking an assumption; disabled when NDEBUG is defined before inclusion.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cassert",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::isdigit / std::tolower",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Character classification/conversion: pass EOF or an unsigned-char value.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cctype",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::memcpy",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Copy bytes between non-overlapping ranges; object lifetime/type requirements apply.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstring",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::memmove",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Copy bytes allowing overlap; does not make arbitrary class objects safely copyable.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstring",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::strlen",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Count bytes before the first zero; pointer must address a terminated string.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstring",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::fopen / std::fclose",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Open/close a C FILE handle; every success needs an owner/cleanup plan.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstdio",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::snprintf",
+      "since": "C++11",
+      "category": "C interoperability",
+      "summary": "Bounded formatting with variadic type requirements; return is required character count excluding terminator.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstdio",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::strtol",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Parse an integer with end-pointer/range checks; unlike from_chars, follows C-locale rules.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstdlib",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::malloc / std::free",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Acquire/release raw storage; no ordinary C++ constructor/destructor pairing.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstdlib",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::time / std::localtime",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Legacy calendar time; localtime may return shared internal storage.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "ctime",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::feclearexcept",
+      "since": "C++11",
+      "category": "C interoperability",
+      "summary": "Manage floating exception flags when the implementation/environment supports meaningful access.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cfenv",
+      "kind": "Symbol"
+    },
+    {
+      "name": "va_start / va_arg / va_end",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "C variadic argument access; types must match promotions and the call contract.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cstdarg",
+      "kind": "Symbol"
+    },
+    {
+      "name": "setjmp / longjmp",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Nonlocal C control transfer; bypassing required C++ destruction can produce undefined behavior.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "csetjmp",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::signal",
+      "since": "C++98",
+      "category": "C interoperability",
+      "summary": "Install restricted signal handlers; most C++ library calls are not permitted inside them.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "csignal",
+      "kind": "Symbol"
+    },
+    {
+      "name": "PRId64",
+      "since": "C++11",
+      "category": "C interoperability",
+      "summary": "Portable printf format macro from cinttypes for an exact-width integer when available.",
+      "url": "/library/c-compatibility#operations-at-a-glance",
+      "header": "cinttypes",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::strstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Deprecated bidirectional stream with legacy buffer ownership rules.",
+      "url": "/library/legacy#operations-at-a-glance",
+      "header": "strstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::istrstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Deprecated input stream over character buffers.",
+      "url": "/library/legacy#operations-at-a-glance",
+      "header": "strstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "std::ostrstream",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Deprecated output stream with freeze/unfreeze concerns.",
+      "url": "/library/legacy#operations-at-a-glance",
+      "header": "strstream",
+      "kind": "Symbol"
+    },
+    {
+      "name": "strstream::str",
+      "since": "C++98",
+      "category": "Input & output",
+      "summary": "Expose the buffer and freeze automatic buffer management in dynamic-buffer cases.",
+      "url": "/library/legacy#operations-at-a-glance",
+      "header": "strstream",
+      "kind": "Symbol"
+    }
+  ]
+}

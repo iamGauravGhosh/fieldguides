@@ -1,0 +1,218 @@
+{
+  "learn": [
+    {
+      "text": "Start learning CUDA",
+      "link": "/learn/"
+    },
+    {
+      "text": "Set up the toolkit and GPU",
+      "link": "/learn/setup"
+    },
+    {
+      "text": "Your first CUDA program",
+      "link": "/learn/first-program"
+    },
+    {
+      "text": "Threads, blocks, and grids",
+      "link": "/learn/threads"
+    },
+    {
+      "text": "Read CUDA errors and fail clearly",
+      "link": "/learn/errors"
+    },
+    {
+      "text": "Build habits that prevent GPU bugs",
+      "link": "/learn/best-practices"
+    },
+    {
+      "text": "A plain-language GPU glossary",
+      "link": "/learn/glossary"
+    }
+  ],
+  "language": [
+    {
+      "text": "CUDA C++ language reference",
+      "link": "/language/"
+    },
+    {
+      "text": "Functions and execution qualifiers",
+      "link": "/language/functions"
+    },
+    {
+      "text": "Kernel launch configuration",
+      "link": "/language/launches"
+    },
+    {
+      "text": "Indexing and grid-stride loops",
+      "link": "/language/indexing"
+    },
+    {
+      "text": "Memory spaces and efficient access",
+      "link": "/language/memory-spaces"
+    },
+    {
+      "text": "Synchronization and the memory model",
+      "link": "/language/synchronization"
+    },
+    {
+      "text": "Atomic operations and thread scope",
+      "link": "/language/atomics"
+    },
+    {
+      "text": "Warps and shuffle operations",
+      "link": "/language/warps"
+    },
+    {
+      "text": "Cooperative Groups",
+      "link": "/language/cooperative-groups"
+    },
+    {
+      "text": "C++ in device code",
+      "link": "/language/cpp"
+    },
+    {
+      "text": "Advanced features and hardware gates",
+      "link": "/language/advanced"
+    }
+  ],
+  "runtime": [
+    {
+      "text": "Runtime API reference",
+      "link": "/runtime/"
+    },
+    {
+      "text": "Allocation, copies, and ownership",
+      "link": "/runtime/memory"
+    },
+    {
+      "text": "Managed memory",
+      "link": "/runtime/managed-memory"
+    },
+    {
+      "text": "Discover and select devices",
+      "link": "/runtime/devices"
+    },
+    {
+      "text": "Streams and asynchronous work",
+      "link": "/runtime/streams"
+    },
+    {
+      "text": "Events and GPU timing",
+      "link": "/runtime/events"
+    },
+    {
+      "text": "Capture and replay a CUDA graph",
+      "link": "/runtime/graphs"
+    },
+    {
+      "text": "Stream-ordered allocation and memory pools",
+      "link": "/runtime/pools"
+    },
+    {
+      "text": "Texture and surface objects",
+      "link": "/runtime/textures"
+    },
+    {
+      "text": "Occupancy and launch resource limits",
+      "link": "/runtime/occupancy"
+    },
+    {
+      "text": "Several GPUs and peer memory",
+      "link": "/runtime/multi-gpu"
+    },
+    {
+      "text": "Runtime family map and specialized APIs",
+      "link": "/runtime/families"
+    }
+  ],
+  "library": [
+    {
+      "text": "Choose the right CUDA library",
+      "link": "/library/"
+    },
+    {
+      "text": "Find a feature or API",
+      "link": "/library/symbols"
+    },
+    {
+      "text": "libcu++: C++ facilities on host and device",
+      "link": "/library/libcudacxx"
+    },
+    {
+      "text": "Thrust: algorithms before custom kernels",
+      "link": "/library/thrust"
+    },
+    {
+      "text": "CUB: device, block, and warp primitives",
+      "link": "/library/cub"
+    },
+    {
+      "text": "Device math, intrinsics, and numeric choices",
+      "link": "/library/math"
+    },
+    {
+      "text": "cuBLAS: vector and matrix mathematics",
+      "link": "/library/cublas"
+    },
+    {
+      "text": "cuFFT: Fourier transforms",
+      "link": "/library/cufft"
+    },
+    {
+      "text": "cuRAND: reproducible random streams",
+      "link": "/library/curand"
+    },
+    {
+      "text": "CUDA library and tool map",
+      "link": "/library/ecosystem"
+    }
+  ],
+  "nvcc": [
+    {
+      "text": "NVCC and the build toolchain",
+      "link": "/nvcc/"
+    },
+    {
+      "text": "Compile CUDA with NVCC",
+      "link": "/nvcc/compiler"
+    },
+    {
+      "text": "Choose GPU targets and PTX fallback",
+      "link": "/nvcc/architectures"
+    },
+    {
+      "text": "Multiple files and device linking",
+      "link": "/nvcc/separate-compilation"
+    },
+    {
+      "text": "Debug memory and synchronization",
+      "link": "/nvcc/debugging"
+    },
+    {
+      "text": "Measure before optimizing",
+      "link": "/nvcc/profiling"
+    },
+    {
+      "text": "Troubleshoot common CUDA failures",
+      "link": "/nvcc/troubleshooting"
+    }
+  ],
+  "recipes": [
+    {
+      "text": "Worked recipes",
+      "link": "/recipes/"
+    },
+    {
+      "text": "Two-dimensional matrix addition",
+      "link": "/recipes/matrix-add"
+    },
+    {
+      "text": "A block reduction, step by step",
+      "link": "/recipes/reduction"
+    },
+    {
+      "text": "Count values with atomics",
+      "link": "/recipes/histogram"
+    }
+  ]
+}

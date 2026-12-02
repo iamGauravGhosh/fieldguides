@@ -1,0 +1,10 @@
+{
+  "name": "@tooling/vitepress",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": { "types": "./config.d.ts", "default": "./config.mjs" } },
+  "bin": { "fieldguide-check": "./bin/check.mjs" },
+  "scripts": { "check": "node --test test/*.test.mjs" },
+  "dependencies": { "vitepress": "catalog:app" }
+}

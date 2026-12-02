@@ -1,0 +1,27 @@
+{
+  "name": "fieldguides",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:c": "pnpm --filter @apps/c dev",
+    "dev:cpp": "pnpm --filter @apps/cpp dev",
+    "docs:dev": "pnpm dev:c",
+    "build": "turbo run build",
+    "docs:build": "turbo run build --filter=@apps/c",
+    "docs:preview": "pnpm --filter @apps/c preview",
+    "check": "turbo run check check:theme",
+    "check:theme": "turbo run check:theme",
+    "new:language": "node tooling/vitepress/bin/new-language.mjs",
+    "dev:haskell": "pnpm --filter @apps/haskell dev",
+    "dev:cuda": "pnpm --filter @apps/cuda dev",
+    "dev:fp": "pnpm --filter @apps/fp dev"
+  },
+  "devDependencies": {
+    "turbo": "catalog:tooling"
+  }
+}

@@ -1,0 +1,90 @@
+name: Validate Fieldguides
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install GNU compilers and C++ example support libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-14 g++-14 make libtbb-dev
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: 9.12.2
+      - run: pnpm check
+        env:
+          CC: gcc-14
+          CXX: g++-14
+          CUDA_SKIP_COMPILER: "1" # Dedicated CUDA workflow validates the toolchain.
+      - name: Compile, link, and execute supported C++ documentation examples
+        run: pnpm --filter @apps/cpp check:examples
+        env:
+          CXX: g++-14
+      - name: Verify the multi-file C++20 example and header dependencies
+        run: |
+          make -C apps/cpp/examples/stats CXX=g++-14
+          apps/cpp/examples/stats/build/stats-demo > /tmp/stats-output.txt
+          diff -u apps/cpp/examples/stats/expected-output.txt /tmp/stats-output.txt
+          make -C apps/cpp/examples/stats -n -W include/stats.hpp CXX=g++-14 > /tmp/stats-rebuild.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          plan = Path('/tmp/stats-rebuild.txt').read_text()
+          assert '-c src/main.cpp -o build/main.o' in plan, plan
+          assert '-c src/stats.cpp -o build/stats.o' in plan, plan
+          PY
+      - name: Compile, link, and run the multi-file C99 example
+        run: |
+          make -C apps/c/examples/temperature CC=gcc-14
+          apps/c/examples/temperature/build/temperature-demo > /tmp/temperature-output.txt
+          diff -u apps/c/examples/temperature/expected-output.txt /tmp/temperature-output.txt
+      - name: Verify public-header changes rebuild both source files
+        run: |
+          make -C apps/c/examples/temperature -n -W include/temperature.h CC=gcc-14 > /tmp/temperature-rebuild.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          plan = Path('/tmp/temperature-rebuild.txt').read_text()
+          assert '-c src/main.c -o build/main.o' in plan, plan
+          assert '-c src/temperature.c -o build/temperature.o' in plan, plan
+          PY
+      - name: Execute Haskell programs and verify expected behavior
+        run: pnpm --filter @apps/haskell test:examples
+      - name: Execute the functional programming examples in five languages
+        run: pnpm --filter @apps/fp test:examples
+        env:
+          CC: gcc-14
+          CXX: g++-14
+      - run: pnpm build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fieldguides
+          path: apps/*/docs/.vitepress/dist
+          include-hidden-files: true
+
+  haskell-compat:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: 9.6.7
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @apps/haskell check
+      - run: pnpm --filter @apps/haskell test:examples

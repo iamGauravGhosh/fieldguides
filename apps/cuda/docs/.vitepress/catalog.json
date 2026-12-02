@@ -1,0 +1,1064 @@
+[
+  {
+    "name": "__global__",
+    "group": "Language",
+    "summary": "GPU kernel entry; launch with execution configuration, return void.",
+    "url": "/language/functions#api"
+  },
+  {
+    "name": "__device__",
+    "group": "Language",
+    "summary": "Device-only function or device storage, depending on declaration.",
+    "url": "/language/functions#api"
+  },
+  {
+    "name": "__host__",
+    "group": "Language",
+    "summary": "Host function; may combine with __device__ for two compilation paths.",
+    "url": "/language/functions#api"
+  },
+  {
+    "name": "__forceinline__",
+    "group": "Language",
+    "summary": "Request inlining of a function; not a correctness tool.",
+    "url": "/language/functions#api"
+  },
+  {
+    "name": "__CUDA_ARCH__",
+    "group": "Language",
+    "summary": "Device-pass target macro; undefined in the host compilation pass.",
+    "url": "/language/functions#api"
+  },
+  {
+    "name": "dim3",
+    "group": "Language",
+    "summary": "Three unsigned dimensions; omitted y and z default to 1.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "threadIdx",
+    "group": "Language",
+    "summary": "Thread coordinates within its block.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "blockIdx",
+    "group": "Language",
+    "summary": "Block coordinates within its grid.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "blockDim",
+    "group": "Language",
+    "summary": "Dimensions of the block.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "gridDim",
+    "group": "Language",
+    "summary": "Dimensions of the grid.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "__launch_bounds__",
+    "group": "Language",
+    "summary": "Annotate intended launch resource bounds; launch must satisfy the stated thread bound.",
+    "url": "/language/launches#api"
+  },
+  {
+    "name": "__shared__",
+    "group": "Language",
+    "summary": "Block-local shared storage; cross-thread accesses require correct synchronization.",
+    "url": "/language/memory-spaces#api"
+  },
+  {
+    "name": "__constant__",
+    "group": "Language",
+    "summary": "Device constant symbol; initialize from host with symbol-copy APIs.",
+    "url": "/language/memory-spaces#api"
+  },
+  {
+    "name": "cudaMemcpyToSymbol",
+    "group": "Language",
+    "summary": "Copy to a device/constant symbol; offsets and counts are in bytes.",
+    "url": "/language/memory-spaces#api"
+  },
+  {
+    "name": "extern __shared__",
+    "group": "Language",
+    "summary": "Dynamic shared region; size provided in launch configuration.",
+    "url": "/language/memory-spaces#api"
+  },
+  {
+    "name": "__syncthreads",
+    "group": "Language",
+    "summary": "Block barrier and memory ordering for participating block threads.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__syncthreads_count",
+    "group": "Language",
+    "summary": "Block collective: count nonzero predicates; all participants must call.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__syncthreads_and",
+    "group": "Language",
+    "summary": "Block collective: test whether all predicates are nonzero.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__syncthreads_or",
+    "group": "Language",
+    "summary": "Block collective: test whether any predicate is nonzero.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__syncwarp",
+    "group": "Language",
+    "summary": "Warp synchronization for the specified participating mask.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__threadfence",
+    "group": "Language",
+    "summary": "Device-scope memory fence; does not make other threads wait.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__threadfence_block",
+    "group": "Language",
+    "summary": "Block-scope memory fence; not a block barrier.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "__threadfence_system",
+    "group": "Language",
+    "summary": "System-scope fence subject to supported memory/platform behavior.",
+    "url": "/language/synchronization#api"
+  },
+  {
+    "name": "atomicAdd",
+    "group": "Language",
+    "summary": "Atomically add; returns prior value. Supported types depend on architecture.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicCAS",
+    "group": "Language",
+    "summary": "Compare-and-swap; returns old value, useful for carefully designed retry loops.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicExch",
+    "group": "Language",
+    "summary": "Atomically exchange a supported scalar value.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicMin",
+    "group": "Language",
+    "summary": "Atomically minimize a supported scalar.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicMax",
+    "group": "Language",
+    "summary": "Atomically maximize a supported scalar.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicAnd",
+    "group": "Language",
+    "summary": "Atomic bitwise AND on supported integer types.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicOr",
+    "group": "Language",
+    "summary": "Atomic bitwise OR on supported integer types.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "atomicXor",
+    "group": "Language",
+    "summary": "Atomic bitwise XOR on supported integer types.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "cuda::atomic",
+    "group": "Language",
+    "summary": "Owning atomic object with explicit thread scope.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "cuda::atomic_ref",
+    "group": "Language",
+    "summary": "Atomic view of a suitably aligned existing object; obey lifetime and access rules.",
+    "url": "/language/atomics#api"
+  },
+  {
+    "name": "cooperative_groups::this_thread_block",
+    "group": "Language",
+    "summary": "Obtain the current block group.",
+    "url": "/language/cooperative-groups#api"
+  },
+  {
+    "name": "cooperative_groups::tiled_partition",
+    "group": "Language",
+    "summary": "Partition a parent group; all required parent participants must cooperate.",
+    "url": "/language/cooperative-groups#api"
+  },
+  {
+    "name": "cooperative_groups::this_grid",
+    "group": "Language",
+    "summary": "Grid group; grid synchronization requires a cooperative launch.",
+    "url": "/language/cooperative-groups#api"
+  },
+  {
+    "name": "cudaLaunchCooperativeKernel",
+    "group": "Language",
+    "summary": "Launch a kernel with cooperative-grid constraints; query device support and residency limits.",
+    "url": "/language/cooperative-groups#api"
+  },
+  {
+    "name": "cuda::barrier",
+    "group": "Advanced",
+    "summary": "Scoped phase barrier; initialize expected participants and obey arrival/wait protocol.",
+    "url": "/language/advanced#api"
+  },
+  {
+    "name": "cuda::pipeline",
+    "group": "Advanced",
+    "summary": "Track asynchronous producer/consumer stages; release only after consumption.",
+    "url": "/language/advanced#api"
+  },
+  {
+    "name": "cuda::memcpy_async",
+    "group": "Advanced",
+    "summary": "Asynchronous copy coordinated with a supported barrier/pipeline; alignment and completion matter.",
+    "url": "/language/advanced#api"
+  },
+  {
+    "name": "nvcuda::wmma",
+    "group": "Advanced",
+    "summary": "Warp-level matrix fragments and operations; architecture/type/layout restrictions apply.",
+    "url": "/language/advanced#api"
+  },
+  {
+    "name": "__cluster_dims__",
+    "group": "Advanced",
+    "summary": "Declare cluster dimensions for supported cluster launches (compute capability 9.0+).",
+    "url": "/language/advanced#api"
+  },
+  {
+    "name": "blockIdx.x * blockDim.x + threadIdx.x",
+    "group": "Language",
+    "summary": "Linear thread index; widen before multiplying for very large inputs.",
+    "url": "/language/indexing#api"
+  },
+  {
+    "name": "grid-stride loop",
+    "group": "Language",
+    "summary": "Advance by blockDim.x * gridDim.x to process more elements than launched threads.",
+    "url": "/language/indexing#api"
+  },
+  {
+    "name": "__shfl_sync",
+    "group": "Language",
+    "summary": "Read a register from a named participating lane.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__shfl_down_sync",
+    "group": "Language",
+    "summary": "Read from a higher lane within the shuffle width; inactive source lanes give undefined values.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__shfl_xor_sync",
+    "group": "Language",
+    "summary": "Exchange according to a lane XOR mask among participants.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__ballot_sync",
+    "group": "Language",
+    "summary": "Return a bit mask of nonzero predicates from the named participants.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__activemask",
+    "group": "Language",
+    "summary": "Snapshot of currently active lanes; not a promise of future collective membership.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__all_sync",
+    "group": "Language",
+    "summary": "Test all predicates among the specified active participants.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "__any_sync",
+    "group": "Language",
+    "summary": "Test whether any predicate among the specified active participants is true.",
+    "url": "/language/warps#api"
+  },
+  {
+    "name": "cudaMalloc",
+    "group": "Runtime",
+    "summary": "Allocate device bytes; writes an owning pointer through the output argument; free with cudaFree.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaFree",
+    "group": "Runtime",
+    "summary": "Release a matching allocation only when its users have completed; do not rely on it as your dependency design.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemcpy",
+    "group": "Runtime",
+    "summary": "Copy a byte count between matching spaces; blocking behavior depends on transfer direction.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemcpyAsync",
+    "group": "Runtime",
+    "summary": "Enqueue a copy of bytes in a stream; host lifetime and pinned-memory rules apply.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemset",
+    "group": "Runtime",
+    "summary": "Set each byte to the supplied low byte; not typed element initialization.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemsetAsync",
+    "group": "Runtime",
+    "summary": "Enqueue byte initialization in a stream.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMallocHost",
+    "group": "Runtime",
+    "summary": "Allocate pinned host bytes; release with cudaFreeHost.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaFreeHost",
+    "group": "Runtime",
+    "summary": "Release a pinned host allocation after all asynchronous uses finish.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaHostRegister",
+    "group": "Runtime",
+    "summary": "Pin an existing supported host range; ownership stays with the original allocator.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaHostUnregister",
+    "group": "Runtime",
+    "summary": "Unregister a previously registered host range after GPU uses finish.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMallocPitch",
+    "group": "Runtime",
+    "summary": "Allocate pitched 2D device storage; returned pitch is bytes per row.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemcpy2D",
+    "group": "Runtime",
+    "summary": "Copy rows with source/destination byte pitches and byte width.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMemcpy3D",
+    "group": "Runtime",
+    "summary": "Copy 3D regions using a fully initialized parameter structure.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaPointerGetAttributes",
+    "group": "Runtime",
+    "summary": "Inspect pointer attributes; address identity alone does not establish CPU accessibility.",
+    "url": "/runtime/memory#api"
+  },
+  {
+    "name": "cudaMallocManaged",
+    "group": "Runtime",
+    "summary": "Allocate a managed CPU/GPU address; synchronize access and release with cudaFree.",
+    "url": "/runtime/managed-memory#api"
+  },
+  {
+    "name": "cudaMemAdvise",
+    "group": "Runtime",
+    "summary": "Provide placement/access advice; advice is not a synchronization operation.",
+    "url": "/runtime/managed-memory#api"
+  },
+  {
+    "name": "cudaMemPrefetchAsync",
+    "group": "Runtime",
+    "summary": "Request placement in a stream; signature and location descriptors depend on toolkit version.",
+    "url": "/runtime/managed-memory#api"
+  },
+  {
+    "name": "cudaStreamCreateWithFlags",
+    "group": "Runtime",
+    "summary": "Create an explicit stream, e.g. cudaStreamNonBlocking to avoid legacy default-stream coupling.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaStreamDestroy",
+    "group": "Runtime",
+    "summary": "Release a stream handle; explicitly wait before releasing user resources.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaStreamSynchronize",
+    "group": "Runtime",
+    "summary": "Wait on the host for preceding work in one stream; check execution errors.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaStreamQuery",
+    "group": "Runtime",
+    "summary": "Nonblocking completion query; cudaErrorNotReady is a pending state.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaStreamWaitEvent",
+    "group": "Runtime",
+    "summary": "Enqueue a dependency on a previously recorded event without making the host wait.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaLaunchHostFunc",
+    "group": "Runtime",
+    "summary": "Schedule a host callback after prior stream work; callbacks must not call CUDA APIs.",
+    "url": "/runtime/streams#api"
+  },
+  {
+    "name": "cudaEventCreate",
+    "group": "Runtime",
+    "summary": "Create a timing-capable event; destroy after its users finish.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventCreateWithFlags",
+    "group": "Runtime",
+    "summary": "Create an event with flags; disable timing for dependency-only events.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventRecord",
+    "group": "Runtime",
+    "summary": "Place an event marker after preceding work in the specified stream.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventSynchronize",
+    "group": "Runtime",
+    "summary": "Block the host until the recorded event completes.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventQuery",
+    "group": "Runtime",
+    "summary": "Query completion without waiting; distinguish cudaErrorNotReady from failure.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventElapsedTime",
+    "group": "Runtime",
+    "summary": "Read milliseconds between completed timing-capable events.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaEventDestroy",
+    "group": "Runtime",
+    "summary": "Release an event handle; manage dependent work lifetimes explicitly.",
+    "url": "/runtime/events#api"
+  },
+  {
+    "name": "cudaStreamBeginCapture",
+    "group": "Runtime",
+    "summary": "Begin recording supported stream operations; obey capture mode restrictions.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaStreamEndCapture",
+    "group": "Runtime",
+    "summary": "End capture and return a graph; handle capture invalidation errors.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGraphInstantiate",
+    "group": "Runtime",
+    "summary": "Create an executable graph from a graph definition; overloads differ by toolkit.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGraphLaunch",
+    "group": "Runtime",
+    "summary": "Enqueue an instantiated graph on a stream; captured resources must still be valid.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGraphExecUpdate",
+    "group": "Runtime",
+    "summary": "Attempt a compatible executable update; inspect update result and recapture if required.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGraphExecDestroy",
+    "group": "Runtime",
+    "summary": "Release executable graph resources after launches complete.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGraphDestroy",
+    "group": "Runtime",
+    "summary": "Release a graph definition; separately manage its executable instances.",
+    "url": "/runtime/graphs#api"
+  },
+  {
+    "name": "cudaGetDeviceCount",
+    "group": "Runtime",
+    "summary": "Report available CUDA devices or a diagnostic error.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaGetDeviceProperties",
+    "group": "Runtime",
+    "summary": "Query a selected ordinal\u2019s properties into cudaDeviceProp.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaDeviceGetAttribute",
+    "group": "Runtime",
+    "summary": "Query one capability/limit; check availability and error return.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaSetDevice",
+    "group": "Runtime",
+    "summary": "Set the calling host thread\u2019s current device.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaGetDevice",
+    "group": "Runtime",
+    "summary": "Read the calling thread\u2019s selected device ordinal.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaDeviceSynchronize",
+    "group": "Runtime",
+    "summary": "Wait for prior work on the current device; reports asynchronous errors.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaDeviceReset",
+    "group": "Runtime",
+    "summary": "Destroy the current device\u2019s process state; avoid in shared library cleanup.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaDriverGetVersion",
+    "group": "Runtime",
+    "summary": "Query driver CUDA compatibility version; not the installed compiler version.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaRuntimeGetVersion",
+    "group": "Runtime",
+    "summary": "Query the runtime API version used by this application.",
+    "url": "/runtime/devices#api"
+  },
+  {
+    "name": "cudaMallocAsync",
+    "group": "Runtime",
+    "summary": "Allocate in stream order from the device pool; supported devices only.",
+    "url": "/runtime/pools#api"
+  },
+  {
+    "name": "cudaFreeAsync",
+    "group": "Runtime",
+    "summary": "Release in stream order after all dependent uses.",
+    "url": "/runtime/pools#api"
+  },
+  {
+    "name": "cudaDeviceGetDefaultMemPool",
+    "group": "Runtime",
+    "summary": "Obtain the default device pool for inspection/configuration.",
+    "url": "/runtime/pools#api"
+  },
+  {
+    "name": "cudaMemPoolSetAttribute",
+    "group": "Runtime",
+    "summary": "Set pool policy, e.g. release threshold; preserve other users\u2019 requirements.",
+    "url": "/runtime/pools#api"
+  },
+  {
+    "name": "cudaMemPoolTrimTo",
+    "group": "Runtime",
+    "summary": "Request release of unused pool storage; not a release of live allocations.",
+    "url": "/runtime/pools#api"
+  },
+  {
+    "name": "cudaCreateTextureObject",
+    "group": "Runtime",
+    "summary": "Create a sampling handle over a compatible resource and descriptors.",
+    "url": "/runtime/textures#api"
+  },
+  {
+    "name": "cudaDestroyTextureObject",
+    "group": "Runtime",
+    "summary": "Release the handle after kernel users complete; backing resource remains separately owned.",
+    "url": "/runtime/textures#api"
+  },
+  {
+    "name": "tex1Dfetch",
+    "group": "Runtime",
+    "summary": "Integer-index fetch from a supported linear texture resource.",
+    "url": "/runtime/textures#api"
+  },
+  {
+    "name": "cudaCreateSurfaceObject",
+    "group": "Runtime",
+    "summary": "Create a surface handle over a compatible CUDA array.",
+    "url": "/runtime/textures#api"
+  },
+  {
+    "name": "surf2Dwrite",
+    "group": "Runtime",
+    "summary": "Write a surface value; horizontal coordinate is measured in bytes.",
+    "url": "/runtime/textures#api"
+  },
+  {
+    "name": "cudaOccupancyMaxPotentialBlockSize",
+    "group": "Runtime",
+    "summary": "Suggest a resource-aware block size; preserve algorithmic requirements.",
+    "url": "/runtime/occupancy#api"
+  },
+  {
+    "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+    "group": "Runtime",
+    "summary": "Estimate resident blocks for a kernel, block width, and dynamic shared size.",
+    "url": "/runtime/occupancy#api"
+  },
+  {
+    "name": "cudaFuncGetAttributes",
+    "group": "Runtime",
+    "summary": "Inspect kernel attributes such as register/shared-memory usage.",
+    "url": "/runtime/occupancy#api"
+  },
+  {
+    "name": "cudaDeviceCanAccessPeer",
+    "group": "Runtime",
+    "summary": "Query directional peer access capability between device ordinals.",
+    "url": "/runtime/multi-gpu#api"
+  },
+  {
+    "name": "cudaDeviceEnablePeerAccess",
+    "group": "Runtime",
+    "summary": "Enable current device access to a peer when supported.",
+    "url": "/runtime/multi-gpu#api"
+  },
+  {
+    "name": "cudaMemcpyPeerAsync",
+    "group": "Runtime",
+    "summary": "Enqueue a copy with explicit source/destination devices; order producers and consumers.",
+    "url": "/runtime/multi-gpu#api"
+  },
+  {
+    "name": "thrust::device_vector",
+    "group": "CCCL",
+    "summary": "Owning device storage; host element access may trigger transfers.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::host_vector",
+    "group": "CCCL",
+    "summary": "Owning host storage with range interoperability.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::sort",
+    "group": "CCCL",
+    "summary": "Sort a valid range using a strict weak ordering.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::stable_sort",
+    "group": "CCCL",
+    "summary": "Sort while preserving relative order of equivalent elements.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::transform",
+    "group": "CCCL",
+    "summary": "Apply a device-callable operation to elements; respect overlap rules.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::copy",
+    "group": "CCCL",
+    "summary": "Copy a range to an adequately sized compatible output.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::copy_if",
+    "group": "CCCL",
+    "summary": "Write selected elements and return output end; allocate maximum output capacity.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::reduce",
+    "group": "CCCL",
+    "summary": "Combine a range with a valid associative operation and initial value.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::transform_reduce",
+    "group": "CCCL",
+    "summary": "Transform and combine without an explicit intermediate range.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::exclusive_scan",
+    "group": "CCCL",
+    "summary": "Produce prefix totals excluding the current input; useful for output offsets.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::inclusive_scan",
+    "group": "CCCL",
+    "summary": "Produce prefix totals including the current input.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::reduce_by_key",
+    "group": "CCCL",
+    "summary": "Reduce adjacent equal-key runs; sort first for global grouping.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::unique",
+    "group": "CCCL",
+    "summary": "Compact consecutive equivalent values; returns the new logical end.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::gather",
+    "group": "CCCL",
+    "summary": "Read values through an index map; indices must be in range.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::scatter",
+    "group": "CCCL",
+    "summary": "Write through an index map; avoid conflicting destination writes.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::sequence",
+    "group": "CCCL",
+    "summary": "Fill a range with an arithmetic sequence.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::count_if",
+    "group": "CCCL",
+    "summary": "Count elements satisfying a device-callable predicate.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::device_pointer_cast",
+    "group": "CCCL",
+    "summary": "Wrap a raw device pointer for iterator dispatch; does not allocate or transfer.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "thrust::cuda::par.on",
+    "group": "CCCL",
+    "summary": "Bind an algorithm policy to an explicit CUDA stream; completion behavior is algorithm/policy specific.",
+    "url": "/library/thrust#api"
+  },
+  {
+    "name": "cub::DeviceReduce::Sum",
+    "group": "CCCL",
+    "summary": "Device-wide sum with explicit output and workspace query/reuse.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::DeviceScan::ExclusiveSum",
+    "group": "CCCL",
+    "summary": "Device-wide prefix sum excluding each current element.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::DeviceScan::InclusiveSum",
+    "group": "CCCL",
+    "summary": "Device-wide prefix sum including each current element.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::DeviceRadixSort::SortKeys",
+    "group": "CCCL",
+    "summary": "Sort supported keys with explicit input/output buffers and scratch.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::DeviceSelect::Flagged",
+    "group": "CCCL",
+    "summary": "Compact flagged inputs; consume the actual selected count.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::DeviceHistogram",
+    "group": "CCCL",
+    "summary": "Compute supported histogram layouts; configure bin/level semantics carefully.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::BlockReduce",
+    "group": "CCCL",
+    "summary": "Block collective with matching template/launch width and shared TempStorage.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::BlockScan",
+    "group": "CCCL",
+    "summary": "Block prefix collective; respect storage reuse barriers.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cub::WarpReduce",
+    "group": "CCCL",
+    "summary": "Warp collective with the documented logical-warp participation rules.",
+    "url": "/library/cub#api"
+  },
+  {
+    "name": "cuda::std::array",
+    "group": "CCCL",
+    "summary": "Fixed-size aggregate storage; location follows the containing object.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "cuda::std::tuple",
+    "group": "CCCL",
+    "summary": "Heterogeneous values with supported host/device operations.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "cuda::std::pair",
+    "group": "CCCL",
+    "summary": "Two values; memory location follows its object.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "cuda::std::optional",
+    "group": "CCCL",
+    "summary": "Optional in-place value; access only when engaged.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "cuda::std::span",
+    "group": "CCCL",
+    "summary": "Non-owning view with C++20 mode/support; does not extend memory lifetime.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "<cuda/std/type_traits>",
+    "group": "CCCL",
+    "summary": "Compile-time type queries; inspect bundled CCCL support.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "cuda::std::complex",
+    "group": "CCCL",
+    "summary": "Supported complex-number representation/operations; not a parallel algorithm.",
+    "url": "/library/libcudacxx#api"
+  },
+  {
+    "name": "sqrtf",
+    "group": "Device math",
+    "summary": "Single-precision square root; define behavior for negative/invalid inputs.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "sinf",
+    "group": "Device math",
+    "summary": "Single-precision sine with ordinary math accuracy contract.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "cosf",
+    "group": "Device math",
+    "summary": "Single-precision cosine.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "expf",
+    "group": "Device math",
+    "summary": "Single-precision exponential; check overflow/underflow for your input range.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "logf",
+    "group": "Device math",
+    "summary": "Single-precision natural logarithm; inputs need the intended domain.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "fmaf",
+    "group": "Device math",
+    "summary": "Fused float multiply-add with one fused rounding.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "hypotf",
+    "group": "Device math",
+    "summary": "Compute a float hypotenuse with a range-aware library implementation.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__sinf",
+    "group": "Device math",
+    "summary": "Fast device sine intrinsic with different accuracy characteristics.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__popc",
+    "group": "Device math",
+    "summary": "Count set bits in an unsigned 32-bit value.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__clz",
+    "group": "Device math",
+    "summary": "Count leading zeros of a 32-bit argument; use the documented zero-input result.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__ffs",
+    "group": "Device math",
+    "summary": "One-based least-significant set-bit position; returns zero when input is zero.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__half",
+    "group": "Device math",
+    "summary": "Half-precision storage/arithmetic type; include cuda_fp16.h and check operation support.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "__nv_bfloat16",
+    "group": "Device math",
+    "summary": "Bfloat16 type; include cuda_bf16.h and check hardware/operation support.",
+    "url": "/library/math#api"
+  },
+  {
+    "name": "cublasCreate",
+    "group": "Toolkit library",
+    "summary": "Create a BLAS handle; amortize setup by reusing it.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cublasSetStream",
+    "group": "Toolkit library",
+    "summary": "Associate the handle with a stream; coordinate shared handle/workspace use.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cublasSaxpy",
+    "group": "Toolkit library",
+    "summary": "Compute y = alpha*x + y for float vectors; n and increments are elements.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cublasSgemm",
+    "group": "Toolkit library",
+    "summary": "Float matrix multiply/add; column-major layout and leading dimensions matter.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cublasSetPointerMode",
+    "group": "Toolkit library",
+    "summary": "Choose host/device location of scalar parameters; match each call\u2019s pointers.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cublasDestroy",
+    "group": "Toolkit library",
+    "summary": "Release the handle after required completion/resource coordination.",
+    "url": "/library/cublas#api"
+  },
+  {
+    "name": "cufftPlan1d",
+    "group": "Toolkit library",
+    "summary": "Create a 1D transform plan with length/type/batch; plan may own workspace.",
+    "url": "/library/cufft#api"
+  },
+  {
+    "name": "cufftExecC2C",
+    "group": "Toolkit library",
+    "summary": "Execute complex-to-complex transform in the chosen direction; inverse is unnormalized.",
+    "url": "/library/cufft#api"
+  },
+  {
+    "name": "cufftSetStream",
+    "group": "Toolkit library",
+    "summary": "Associate a transform plan with a CUDA stream.",
+    "url": "/library/cufft#api"
+  },
+  {
+    "name": "cufftDestroy",
+    "group": "Toolkit library",
+    "summary": "Release a transform plan after its outstanding uses finish.",
+    "url": "/library/cufft#api"
+  },
+  {
+    "name": "curandCreateGenerator",
+    "group": "Toolkit library",
+    "summary": "Create a generator with a selected algorithm.",
+    "url": "/library/curand#api"
+  },
+  {
+    "name": "curandSetPseudoRandomGeneratorSeed",
+    "group": "Toolkit library",
+    "summary": "Set the pseudorandom seed; other generator settings also affect reproducibility.",
+    "url": "/library/curand#api"
+  },
+  {
+    "name": "curandGenerateUniform",
+    "group": "Toolkit library",
+    "summary": "Generate float samples in (0, 1] into device output.",
+    "url": "/library/curand#api"
+  },
+  {
+    "name": "curandSetStream",
+    "group": "Toolkit library",
+    "summary": "Associate host-API generation with an explicit stream.",
+    "url": "/library/curand#api"
+  },
+  {
+    "name": "curand_init",
+    "group": "Toolkit library",
+    "summary": "Device API state initialization; choose independent logical sequences.",
+    "url": "/library/curand#api"
+  },
+  {
+    "name": "curandDestroyGenerator",
+    "group": "Toolkit library",
+    "summary": "Release the generator after outstanding uses finish.",
+    "url": "/library/curand#api"
+  }
+]

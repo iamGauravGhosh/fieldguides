@@ -1,0 +1,25 @@
+{
+  "name": "@apps/cpp",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "fieldguide": {
+    "language": "C++",
+    "port": 5174
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1",
+    "check": "node scripts/check.mjs",
+    "check:examples": "node scripts/check.mjs --run",
+    "check:theme": "node scripts/check-theme.mjs"
+  },
+  "devDependencies": {
+    "@packages/theme": "workspace:*",
+    "@tooling/vitepress": "workspace:*",
+    "@tooling/tsconfig": "workspace:*",
+    "vitepress": "catalog:app",
+    "vue": "catalog:app"
+  }
+}

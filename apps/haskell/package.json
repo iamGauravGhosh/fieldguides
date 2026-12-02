@@ -1,0 +1,25 @@
+{
+  "name": "@apps/haskell",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "fieldguide": {
+    "language": "Haskell",
+    "port": 5175
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5175 --strictPort",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1",
+    "check": "fieldguide-check && node scripts/check.mjs",
+    "check:examples": "node scripts/check-examples.mjs",
+    "test:examples": "node scripts/run-examples.mjs"
+  },
+  "devDependencies": {
+    "@packages/theme": "workspace:*",
+    "@tooling/vitepress": "workspace:*",
+    "@tooling/tsconfig": "workspace:*",
+    "vitepress": "catalog:app",
+    "vue": "catalog:app"
+  }
+}

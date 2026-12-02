@@ -1,0 +1,110 @@
+[
+  {
+    "file": "vector-add.cu",
+    "page": "learn/first-program",
+    "expected": "1003 sums verified: 2 + 3 = 5\n",
+    "libs": []
+  },
+  {
+    "file": "managed.cu",
+    "page": "runtime/managed-memory",
+    "expected": "8 managed squares verified\n",
+    "libs": []
+  },
+  {
+    "file": "grid-stride.cu",
+    "page": "language/indexing",
+    "expected": "1003 grid-stride values verified\n",
+    "libs": []
+  },
+  {
+    "file": "matrix-add.cu",
+    "page": "recipes/matrix-add",
+    "expected": "5 x 7 matrix verified\n",
+    "libs": []
+  },
+  {
+    "file": "block-reduce.cu",
+    "page": "recipes/reduction",
+    "expected": "sum = 1003\n",
+    "libs": []
+  },
+  {
+    "file": "histogram.cu",
+    "page": "recipes/histogram",
+    "expected": "16 histogram bins verified\n",
+    "libs": []
+  },
+  {
+    "file": "warp-sum.cu",
+    "page": "language/warps",
+    "expected": "warp sum = 496\n",
+    "libs": []
+  },
+  {
+    "file": "streams.cu",
+    "page": "runtime/streams",
+    "expected": "1003 streamed values verified\n",
+    "libs": []
+  },
+  {
+    "file": "events.cu",
+    "page": "runtime/events",
+    "expected": "100 timed launches verified\n",
+    "libs": []
+  },
+  {
+    "file": "graphs.cu",
+    "page": "runtime/graphs",
+    "expected": "2 graph replays verified\n",
+    "libs": []
+  },
+  {
+    "file": "thrust.cu",
+    "page": "library/thrust",
+    "expected": "even square sum = 20\n",
+    "libs": []
+  },
+  {
+    "file": "cub.cu",
+    "page": "library/cub",
+    "expected": "CUB sum = 10\n",
+    "libs": []
+  },
+  {
+    "file": "libcudacxx.cu",
+    "page": "library/libcudacxx",
+    "expected": "libcu++ result = 12\n",
+    "libs": []
+  },
+  {
+    "file": "cublas.cu",
+    "page": "library/cublas",
+    "expected": "cuBLAS SAXPY verified: 12 24 36 48\n",
+    "libs": [
+      "cublas"
+    ]
+  },
+  {
+    "file": "cufft.cu",
+    "page": "library/cufft",
+    "expected": "cuFFT spectrum verified: 4 0 0 0\n",
+    "libs": [
+      "cufft"
+    ]
+  },
+  {
+    "file": "curand.cu",
+    "page": "library/curand",
+    "expected": "1024 samples verified in (0, 1]\n",
+    "libs": [
+      "curand"
+    ]
+  },
+  {
+    "file": "texture.cu",
+    "page": "runtime/textures",
+    "expected": "4 texture fetches verified\n",
+    "libs": []
+  }
+]

@@ -1,0 +1,757 @@
+[
+  {
+    "module": "Data.Foldable",
+    "expression": "toList (Just 3)",
+    "result": "[3]"
+  },
+  {
+    "module": "Data.Foldable",
+    "expression": "traverse_ print [1,2]",
+    "result": "prints 1 then 2 on separate lines"
+  },
+  {
+    "module": "Foreign.C.Error",
+    "expression": "resetErrno >> getErrno",
+    "result": "returns the reset errno value"
+  },
+  {
+    "module": "Foreign.C.Error",
+    "expression": "errnoToIOError \"open\" eNOENT Nothing (Just \"missing.txt\")",
+    "result": "an IOError describing absent input"
+  },
+  {
+    "module": "Foreign.C.Error",
+    "expression": "throwErrnoIfMinus1 \"operation\" (pure (7 :: Int))",
+    "result": "returns 7"
+  },
+  {
+    "module": "Data.Word",
+    "expression": "(maxBound :: Word8)",
+    "result": "255"
+  },
+  {
+    "module": "Data.Array",
+    "expression": "elems (listArray (1,3) [10,20,30] :: Array Int Int)",
+    "result": "[10,20,30]"
+  },
+  {
+    "module": "Data.Array",
+    "expression": "(listArray (1,3) [10,20,30] :: Array Int Int) ! 2",
+    "result": "20"
+  },
+  {
+    "module": "Data.Array",
+    "expression": "elems ((listArray (0,1) [10,20] :: Array Int Int) // [(1,99)])",
+    "result": "[10,99]"
+  },
+  {
+    "module": "Data.Array",
+    "expression": "elems (accumArray (+) 0 (1,3) [(1,2),(1,4)] :: Array Int Int)",
+    "result": "[6,0,0]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "foldl' (+) 0 [1..5]",
+    "result": "15"
+  },
+  {
+    "module": "Data.List",
+    "expression": "intercalate \", \" [\"Ada\",\"Grace\"]",
+    "result": "\"Ada, Grace\""
+  },
+  {
+    "module": "Data.List",
+    "expression": "transpose [[1,2],[3,4]]",
+    "result": "[[1,3],[2,4]]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "unfoldr (\\n -> if n == 0 then Nothing else Just (n,n-1)) 3",
+    "result": "[3,2,1]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "mapAccumL (\\s x -> (s+x,s+x)) 0 [1,2,3]",
+    "result": "(6,[1,3,6])"
+  },
+  {
+    "module": "Data.List",
+    "expression": "stripPrefix \"pre\" \"prefix\"",
+    "result": "Just \"fix\""
+  },
+  {
+    "module": "Data.List",
+    "expression": "group \"aabba\"",
+    "result": "[\"aa\",\"bb\",\"a\"]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "partition even [1,2,3,4]",
+    "result": "([2,4],[1,3])"
+  },
+  {
+    "module": "Data.List",
+    "expression": "elemIndices 'a' \"banana\"",
+    "result": "[1,3,5]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "delete 2 [1,2,2,3]",
+    "result": "[1,2,3]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "intersect [1,1,2] [1]",
+    "result": "[1,1]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "sort [3,1,2,1]",
+    "result": "[1,1,2,3]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "maximumBy compare [3,1,4]",
+    "result": "4"
+  },
+  {
+    "module": "Data.List",
+    "expression": "zip4 [1] [True] ['a'] [\"x\"]",
+    "result": "[(1,True,'a',\"x\")]"
+  },
+  {
+    "module": "Data.List",
+    "expression": "genericLength \"hello\" :: Integer",
+    "result": "5"
+  },
+  {
+    "module": "Data.Complex",
+    "expression": "realPart (3 :+ 4 :: Complex Double)",
+    "result": "3.0"
+  },
+  {
+    "module": "Data.Complex",
+    "expression": "magnitude (3 :+ 4 :: Complex Double)",
+    "result": "5.0"
+  },
+  {
+    "module": "Prelude",
+    "expression": "const 5 \"ignored\"",
+    "result": "5"
+  },
+  {
+    "module": "Prelude",
+    "expression": "snd (\"age\",36)",
+    "result": "36"
+  },
+  {
+    "module": "Prelude",
+    "expression": "uncurry (+) (3,4)",
+    "result": "7"
+  },
+  {
+    "module": "Prelude",
+    "expression": "(length . words) \"one two\"",
+    "result": "2"
+  },
+  {
+    "module": "Prelude",
+    "expression": "compare (3 :: Int) 5",
+    "result": "LT"
+  },
+  {
+    "module": "Prelude",
+    "expression": "max (3 :: Int) 8",
+    "result": "8"
+  },
+  {
+    "module": "Prelude",
+    "expression": "False && (error \"unused\" :: Bool)",
+    "result": "False"
+  },
+  {
+    "module": "Prelude",
+    "expression": "map (* 2) (filter odd [1..5])",
+    "result": "[2,6,10]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "tail [1,2,3]",
+    "result": "[2,3]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "null ([] :: [Int])",
+    "result": "True"
+  },
+  {
+    "module": "Prelude",
+    "expression": "concatMap (\\n -> [n,n]) [1,2]",
+    "result": "[1,1,2,2]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "splitAt 2 [10,20,30]",
+    "result": "([10,20],[30])"
+  },
+  {
+    "module": "Prelude",
+    "expression": "span (< 3) [1,2,4,1]",
+    "result": "([1,2],[4,1])"
+  },
+  {
+    "module": "Prelude",
+    "expression": "lookup \"Ada\" [(\"Ada\",36)]",
+    "result": "Just 36"
+  },
+  {
+    "module": "Prelude",
+    "expression": "foldr (:) [] [1,2,3]",
+    "result": "[1,2,3]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "scanl (+) 0 [1,2,3]",
+    "result": "[0,1,3,6]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "all even [2,4,6]",
+    "result": "True"
+  },
+  {
+    "module": "Prelude",
+    "expression": "sum [1..5]",
+    "result": "15"
+  },
+  {
+    "module": "Prelude",
+    "expression": "take 4 (iterate (*2) 1)",
+    "result": "[1,2,4,8]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "zipWith (+) [1,2] [10,20,30]",
+    "result": "[11,22]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "words \"  one  two\\n\"",
+    "result": "[\"one\",\"two\"]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "show (Just (3 :: Int))",
+    "result": "\"Just 3\""
+  },
+  {
+    "module": "Prelude",
+    "expression": "reads \"12rest\" :: [(Int,String)]",
+    "result": "[(12,\"rest\")]"
+  },
+  {
+    "module": "Prelude",
+    "expression": "seq (Just (error \"inside\")) 7",
+    "result": "7"
+  },
+  {
+    "module": "Prelude",
+    "expression": "fmap (+1) (Just 3)",
+    "result": "Just 4"
+  },
+  {
+    "module": "Prelude",
+    "expression": "putStrLn \"hello\"",
+    "result": "prints hello and a newline"
+  },
+  {
+    "module": "Prelude",
+    "expression": "writeFile \"note.txt\" \"hello\\n\"",
+    "result": "writes a file containing hello and a newline"
+  },
+  {
+    "module": "Control.Applicative",
+    "expression": "liftA2 (+) (Just 2) (Just 3)",
+    "result": "Just 5"
+  },
+  {
+    "module": "Control.Applicative",
+    "expression": "(Nothing <|> Just 3)",
+    "result": "Just 3"
+  },
+  {
+    "module": "Control.Applicative",
+    "expression": "getZipList ((+) <$> ZipList [1,2] <*> ZipList [10,20])",
+    "result": "[11,22]"
+  },
+  {
+    "module": "Data.Bits",
+    "expression": "(6 .&. 3) :: Int",
+    "result": "2"
+  },
+  {
+    "module": "Data.Bits",
+    "expression": "testBit (setBit (0 :: Int) 3) 3",
+    "result": "True"
+  },
+  {
+    "module": "Data.Bits",
+    "expression": "shiftL (3 :: Int) 2",
+    "result": "12"
+  },
+  {
+    "module": "Data.Bits",
+    "expression": "popCount (15 :: Int)",
+    "result": "4"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "isAlpha 'λ'",
+    "result": "True"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "isHexDigit 'f'",
+    "result": "True"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "isSpace '\\n'",
+    "result": "True"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "isAscii 'λ'",
+    "result": "False"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "map toUpper \"hello\"",
+    "result": "\"HELLO\""
+  },
+  {
+    "module": "Data.Char",
+    "expression": "ord 'A'",
+    "result": "65"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "digitToInt 'F'",
+    "result": "15"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "generalCategory 'A'",
+    "result": "UppercaseLetter"
+  },
+  {
+    "module": "Data.Char",
+    "expression": "showLitChar '\\n' \"\"",
+    "result": "\"\\\\n\""
+  },
+  {
+    "module": "Foreign.Marshal.Array",
+    "expression": "allocaArray 2 (\\p -> pokeArray p ([10,20] :: [Int]) >> peekArray 2 p)",
+    "result": "returns [10,20]"
+  },
+  {
+    "module": "Foreign.Marshal.Array",
+    "expression": "withArray ([1,2] :: [Int]) (peekArray 2)",
+    "result": "returns [1,2]"
+  },
+  {
+    "module": "Foreign.Marshal.Array",
+    "expression": "withArrayLen ([1,2,3] :: [Int]) (\\n _ -> pure n)",
+    "result": "returns 3"
+  },
+  {
+    "module": "Foreign.Marshal.Array",
+    "expression": "withArray ([1,2,3] :: [Int]) (\\p -> peek (advancePtr p 1))",
+    "result": "returns 2"
+  },
+  {
+    "module": "Foreign.C",
+    "expression": "withCString \"hello\" peekCString",
+    "result": "returns \"hello\""
+  },
+  {
+    "module": "Foreign.Marshal.Error",
+    "expression": "throwIfNeg (const \"negative\") (pure (7 :: Int))",
+    "result": "returns 7"
+  },
+  {
+    "module": "Foreign.Ptr",
+    "expression": "nullPtr == (nullPtr :: Ptr Int)",
+    "result": "True"
+  },
+  {
+    "module": "Foreign.Ptr",
+    "expression": "nullFunPtr == (nullFunPtr :: FunPtr (IO ()))",
+    "result": "True"
+  },
+  {
+    "module": "Foreign.Ptr",
+    "expression": "wordPtrToPtr (ptrToWordPtr (nullPtr :: Ptr Int)) == (nullPtr :: Ptr Int)",
+    "result": "True"
+  },
+  {
+    "module": "Foreign.Marshal",
+    "expression": "with (9 :: Int) peek",
+    "result": "returns 9"
+  },
+  {
+    "module": "Foreign.C.String",
+    "expression": "withCString \"hello\" peekCString",
+    "result": "returns \"hello\""
+  },
+  {
+    "module": "Foreign.C.String",
+    "expression": "withCStringLen \"hi\" (\\(_,n) -> pure n)",
+    "result": "returns the encoded length, 2 for ASCII hi"
+  },
+  {
+    "module": "Foreign.C.String",
+    "expression": "withCWString \"hi\" peekCWString",
+    "result": "returns \"hi\""
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "tryIOError (ioError (userError \"bad input\")) :: IO (Either IOError ())",
+    "result": "returns Left with an IO error"
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "isUserError (userError \"bad\")",
+    "result": "True"
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "ioeGetErrorString (userError \"bad\")",
+    "result": "\"bad\""
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "ioeGetErrorString (ioeSetErrorString (userError \"old\") \"new\")",
+    "result": "\"new\""
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "isEOFError (mkIOError eofErrorType \"reader\" Nothing Nothing)",
+    "result": "True"
+  },
+  {
+    "module": "System.IO.Error",
+    "expression": "isEOFErrorType eofErrorType",
+    "result": "True"
+  },
+  {
+    "module": "System.Exit",
+    "expression": "exitWith (ExitFailure 2)",
+    "result": "process exits unsuccessfully with code 2"
+  },
+  {
+    "module": "System.Exit",
+    "expression": "exitSuccess",
+    "result": "process exits successfully"
+  },
+  {
+    "module": "Data.Ix",
+    "expression": "index (3 :: Int,5) 4",
+    "result": "1"
+  },
+  {
+    "module": "Data.Traversable",
+    "expression": "traverse (\\n -> if n > 0 then Just n else Nothing) [1,2]",
+    "result": "Just [1,2]"
+  },
+  {
+    "module": "Foreign.Marshal.Utils",
+    "expression": "with (8 :: Int) peek",
+    "result": "returns 8"
+  },
+  {
+    "module": "Foreign.Marshal.Utils",
+    "expression": "toBool (2 :: Int)",
+    "result": "True"
+  },
+  {
+    "module": "Foreign.Marshal.Utils",
+    "expression": "allocaBytes 4 (\\p -> fillBytes p 0 4)",
+    "result": "writes four zero bytes"
+  },
+  {
+    "module": "Foreign.Marshal.Utils",
+    "expression": "maybePeek peek (nullPtr :: Ptr Int)",
+    "result": "returns Nothing"
+  },
+  {
+    "module": "System.Environment",
+    "expression": "getArgs",
+    "result": "returns the current command-line arguments"
+  },
+  {
+    "module": "System.Environment",
+    "expression": "lookupEnv \"FIELDGUIDE_MISSING\"",
+    "result": "Nothing when that variable is unset"
+  },
+  {
+    "module": "System.Environment",
+    "expression": "lookup \"PATH\" <$> getEnvironment",
+    "result": "an optional PATH value"
+  },
+  {
+    "module": "Foreign.ForeignPtr",
+    "expression": "newForeignPtr_ nullPtr",
+    "result": "returns a wrapper around a null pointer"
+  },
+  {
+    "module": "Text.Read",
+    "expression": "readMaybe \"42x\" :: Maybe Int",
+    "result": "Nothing"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "mapM (\\x -> Just (x+1)) [1,2]",
+    "result": "Just [2,3]"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "sequence [Just 1,Just 2]",
+    "result": "Just [1,2]"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "((\\x -> Just (x+1)) >=> (\\x -> Just (x*2))) 3",
+    "result": "Just 8"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "join (Just (Just 3))",
+    "result": "Just 3"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "when True (Just ())",
+    "result": "Just ()"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "replicateM 3 (Just 7)",
+    "result": "Just [7,7,7]"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "filterM (\\x -> Just (even x)) [1,2,3,4]",
+    "result": "Just [2,4]"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "foldM (\\s x -> if x < 0 then Nothing else Just (s+x)) 0 [1,2]",
+    "result": "Just 3"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "[1,2] >>= (\\x -> guard (even x) >> pure x)",
+    "result": "[2]"
+  },
+  {
+    "module": "Control.Monad",
+    "expression": "liftM2 (+) (Just 2) (Just 3)",
+    "result": "Just 5"
+  },
+  {
+    "module": "Data.Maybe",
+    "expression": "maybe \"unknown\" show (Just (42 :: Int))",
+    "result": "\"42\""
+  },
+  {
+    "module": "Data.Maybe",
+    "expression": "isNothing (Nothing :: Maybe Int)",
+    "result": "True"
+  },
+  {
+    "module": "Data.Maybe",
+    "expression": "fromMaybe 0 Nothing",
+    "result": "0"
+  },
+  {
+    "module": "Data.Maybe",
+    "expression": "listToMaybe [10,20]",
+    "result": "Just 10"
+  },
+  {
+    "module": "Data.Maybe",
+    "expression": "catMaybes [Just 1,Nothing,Just 3]",
+    "result": "[1,3]"
+  },
+  {
+    "module": "Numeric",
+    "expression": "showHex (255 :: Int) \"\"",
+    "result": "\"ff\""
+  },
+  {
+    "module": "Numeric",
+    "expression": "readHex \"ff!\" :: [(Int,String)]",
+    "result": "[(255,\"!\")]"
+  },
+  {
+    "module": "Numeric",
+    "expression": "showFFloat (Just 2) (3.5 :: Double) \"\"",
+    "result": "\"3.50\""
+  },
+  {
+    "module": "Numeric",
+    "expression": "lexDigits \"123x\"",
+    "result": "[(\"123\",\"x\")]"
+  },
+  {
+    "module": "Data.Either",
+    "expression": "partitionEithers [Left \"bad\",Right (3 :: Int),Left \"empty\"]",
+    "result": "([\"bad\",\"empty\"],[3])"
+  },
+  {
+    "module": "Foreign",
+    "expression": "alloca (\\p -> poke p (42 :: Int) >> peek p)",
+    "result": "returns 42"
+  },
+  {
+    "module": "Foreign.StablePtr",
+    "expression": "newStablePtr \"Ada\" >>= (\\p -> deRefStablePtr p >>= (\\x -> freeStablePtr p >> pure x))",
+    "result": "returns \"Ada\" on the successful path"
+  },
+  {
+    "module": "Foreign.Marshal.Alloc",
+    "expression": "alloca (\\p -> poke p (42 :: Int) >> peek p)",
+    "result": "returns 42"
+  },
+  {
+    "module": "Foreign.Marshal.Alloc",
+    "expression": "malloc >>= (\\p -> poke p (5 :: Int) >> peek p >>= (\\n -> free p >> pure n))",
+    "result": "returns 5 on the successful path"
+  },
+  {
+    "module": "Data.Monoid",
+    "expression": "mconcat [\"one\",\"two\"]",
+    "result": "\"onetwo\""
+  },
+  {
+    "module": "Data.Monoid",
+    "expression": "getSum (mconcat [Sum 2,Sum 3])",
+    "result": "5"
+  },
+  {
+    "module": "Foreign.C.Types",
+    "expression": "fromIntegral (42 :: Int) :: CInt",
+    "result": "42"
+  },
+  {
+    "module": "Foreign.C.Types",
+    "expression": "realToFrac (3.5 :: Double) :: CDouble",
+    "result": "3.5"
+  },
+  {
+    "module": "Foreign.Storable",
+    "expression": "sizeOf (0 :: Int)",
+    "result": "the machine Int storage size in bytes"
+  },
+  {
+    "module": "Foreign.Storable",
+    "expression": "alloca (\\p -> poke p (12 :: Int) >> peek p)",
+    "result": "returns 12"
+  },
+  {
+    "module": "Data.Int",
+    "expression": "(minBound :: Int8, maxBound :: Int8)",
+    "result": "(-128,127)"
+  },
+  {
+    "module": "Data.Ratio",
+    "expression": "(1 % 3 + 1 % 6) :: Rational",
+    "result": "1 % 2"
+  },
+  {
+    "module": "Data.Ratio",
+    "expression": "approxRational (0.333 :: Double) 0.001",
+    "result": "1 % 3"
+  },
+  {
+    "module": "System.IO",
+    "expression": "hPutStrLn stderr \"invalid input\"",
+    "result": "prints a diagnostic to standard error"
+  },
+  {
+    "module": "System.IO",
+    "expression": "withFile \"note.txt\" WriteMode (\\h -> hPutStrLn h \"hello\")",
+    "result": "writes hello and a newline"
+  },
+  {
+    "module": "System.IO",
+    "expression": "withFile \"note.txt\" ReadMode hIsReadable",
+    "result": "True for a readable opened file"
+  },
+  {
+    "module": "System.IO",
+    "expression": "writeFile \"note.txt\" \"one\\n\" >> appendFile \"note.txt\" \"two\\n\"",
+    "result": "writes two lines to note.txt"
+  },
+  {
+    "module": "System.IO",
+    "expression": "getLine",
+    "result": "returns the typed line without its newline"
+  },
+  {
+    "module": "System.IO",
+    "expression": "putStrLn \"hello\"",
+    "result": "prints hello without quotation marks"
+  },
+  {
+    "module": "System.IO",
+    "expression": "readIO \"42\" :: IO Int",
+    "result": "returns 42"
+  },
+  {
+    "module": "System.IO",
+    "expression": "withFile \"note.txt\" ReadMode hFileSize",
+    "result": "returns its byte size"
+  },
+  {
+    "module": "System.IO",
+    "expression": "hWaitForInput stdin 0",
+    "result": "reports whether input is immediately available"
+  },
+  {
+    "module": "System.IO",
+    "expression": "hFlush stdout",
+    "result": "flushes pending output"
+  },
+  {
+    "module": "System.IO",
+    "expression": "withFile \"note.txt\" ReadMode hTell",
+    "result": "0 at the initial position"
+  },
+  {
+    "module": "System.IO",
+    "expression": "hIsTerminalDevice stdin",
+    "result": "True when attached to a terminal"
+  },
+  {
+    "module": "System.IO",
+    "expression": "fixIO (\\_ -> pure (7 :: Int))",
+    "result": "returns 7"
+  },
+  {
+    "module": "Control.Exception",
+    "expression": "try (pure 3) :: IO (Either IOException Int)",
+    "result": "returns Right 3"
+  },
+  {
+    "module": "Control.Exception",
+    "expression": "bracket (pure ()) (const (pure ())) (const (pure 7))",
+    "result": "returns 7"
+  },
+  {
+    "module": "Control.Exception",
+    "expression": "evaluate (Just (error \"later\"))",
+    "result": "returns a Just without forcing its payload"
+  }
+]

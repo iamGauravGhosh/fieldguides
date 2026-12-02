@@ -1,0 +1,12 @@
+# C Fieldguide materials
+newmtl aluminium
+Ka 0.15 0.16 0.19
+Kd 0.68 0.70 0.76
+Ks 0.95 0.95 1.0
+Ns 180
+
+newmtl graphite
+Ka 0.04 0.04 0.05
+Kd 0.18 0.18 0.22
+Ks 0.3 0.3 0.35
+Ns 48

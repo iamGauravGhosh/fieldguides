@@ -1,0 +1,47 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": [
+    "packages/theme/**",
+    "tooling/vitepress/**",
+    "tooling/tsconfig/**"
+  ],
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "docs/.vitepress/dist/**"
+      ]
+    },
+    "check": {
+      "dependsOn": [
+        "^check"
+      ],
+      "cache": false,
+      "env": [
+        "CC",
+        "CXX",
+        "GHC",
+        "NVCC",
+        "CUDA_HOST_CXX",
+        "CUDA_ARCH",
+        "CUDA_SKIP_COMPILER"
+      ]
+    },
+    "check:theme": {
+      "dependsOn": [
+        "^check"
+      ],
+      "cache": false
+    },
+    "preview": {
+      "cache": false,
+      "persistent": true
+    }
+  }
+}

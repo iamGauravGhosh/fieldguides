@@ -1,0 +1,52 @@
+name: Validate CUDA examples
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_gpu:
+        description: Run examples on a configured self-hosted CUDA GPU runner
+        type: boolean
+        default: false
+      architecture:
+        description: Real GPU target supported by the runner and its NVCC
+        type: string
+        default: sm_75
+permissions:
+  contents: read
+jobs:
+  cuda-compile:
+    runs-on: ubuntu-24.04
+    container: nvidia/cuda:13.0.0-devel-ubuntu24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Check CUDA documentation and baseline preprocessing
+        run: pnpm --filter @apps/cuda check
+      - name: Compile and link every complete CUDA program (no GPU required)
+        run: pnpm --filter @apps/cuda ci:compile
+
+  cuda-gpu:
+    if: github.event_name == 'workflow_dispatch' && inputs.run_gpu
+    runs-on: [self-hosted, linux, x64, gpu]
+    env:
+      CUDA_ARCH: ${{ inputs.architecture }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Execute programs and verify their calculated results and output
+        run: pnpm --filter @apps/cuda ci:gpu

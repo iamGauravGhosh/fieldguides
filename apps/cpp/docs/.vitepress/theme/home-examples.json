@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Values",
+    "file": "greeting.cpp",
+    "source": "learn/first-program.md",
+    "link": "/learn/first-program",
+    "code": "#include <iostream>\n#include <string>\n\nint main() {\n    const std::string name = \"Ada\";\n    std::cout << \"Hello, \" << name << \"!\\n\";\n}",
+    "result": "Hello, Ada!",
+    "resultLabel": "Output"
+  },
+  {
+    "name": "Containers",
+    "file": "vector-basics.cpp",
+    "source": "library/vector.md",
+    "link": "/library/vector",
+    "code": "#include <cassert>\n#include <vector>\nint main() {\n    std::vector<int> values{10, 20};\n    values.reserve(8);\n    values.push_back(30);\n    values.at(1) = 25;\n    assert(values.size() == 3 && values.back() == 30);\n    assert(values[1] == 25);\n}",
+    "result": "{10, 25, 30}",
+    "resultLabel": "values"
+  },
+  {
+    "name": "Ownership",
+    "file": "owner.cpp",
+    "source": "learn/ownership.md",
+    "link": "/learn/ownership",
+    "code": "#include <iostream>\n#include <memory>\n#include <string>\n#include <utility>\n\nint main() {\n    auto owner = std::make_unique<std::string>(\"fieldguide\");\n    const std::string& borrowed = *owner;\n    std::cout << borrowed << '\\n';\n    auto next_owner = std::move(owner);\n    std::cout << std::boolalpha << (owner == nullptr) << '\\n';\n    std::cout << *next_owner << '\\n';\n}",
+    "result": "fieldguide\ntrue\nfieldguide",
+    "resultLabel": "Output"
+  }
+]

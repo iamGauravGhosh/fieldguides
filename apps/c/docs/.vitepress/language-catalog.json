@@ -1,0 +1,1414 @@
+{
+  "entries": [
+    {
+      "name": "typedef",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/typedef",
+      "summary": "Declare a type alias; includes structs, callbacks, arrays, opaque interfaces, VLA aliases, and const pitfalls.",
+      "keywords": "Declare a type alias; includes structs, callbacks, arrays, opaque interfaces, VLA aliases, and const pitfalls."
+    },
+    {
+      "name": "const",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Memory & lifetime",
+      "url": "/language/qualifiers",
+      "summary": "Qualify access to an object; read-only access and observable volatile accesses have different contracts.",
+      "keywords": "Qualify access to an object; read-only access and observable volatile accesses have different contracts."
+    },
+    {
+      "name": "volatile",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Memory & lifetime",
+      "url": "/language/qualifiers",
+      "summary": "Qualify access to an object; read-only access and observable volatile accesses have different contracts.",
+      "keywords": "Qualify access to an object; read-only access and observable volatile accesses have different contracts."
+    },
+    {
+      "name": "auto",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Functions & modules",
+      "url": "/language/storage",
+      "summary": "C99 automatic-storage declarations and address-taking restrictions; these meanings differ from later auto inference.",
+      "keywords": "C99 automatic-storage declarations and address-taking restrictions; these meanings differ from later auto inference."
+    },
+    {
+      "name": "register",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Functions & modules",
+      "url": "/language/storage",
+      "summary": "C99 automatic-storage declarations and address-taking restrictions; these meanings differ from later auto inference.",
+      "keywords": "C99 automatic-storage declarations and address-taking restrictions; these meanings differ from later auto inference."
+    },
+    {
+      "name": "static",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Functions & modules",
+      "url": "/language/modules",
+      "summary": "Control linkage and definitions; includes file/local static, extern declarations, tentative definitions, and headers.",
+      "keywords": "Control linkage and definitions; includes file/local static, extern declarations, tentative definitions, and headers."
+    },
+    {
+      "name": "extern",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Functions & modules",
+      "url": "/language/modules",
+      "summary": "Control linkage and definitions; includes file/local static, extern declarations, tentative definitions, and headers.",
+      "keywords": "Control linkage and definitions; includes file/local static, extern declarations, tentative definitions, and headers."
+    },
+    {
+      "name": "char",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "short",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "int",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "long",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "signed",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "unsigned",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "float",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "double",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "void",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation.",
+      "keywords": "Fundamental integer, floating, character, and no-value types; ranges and representations depend on the implementation."
+    },
+    {
+      "name": "struct",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/aggregates",
+      "summary": "Build compound types with separate or overlapping members; includes tags, layout, tagged unions, and flexible arrays.",
+      "keywords": "Build compound types with separate or overlapping members; includes tags, layout, tagged unions, and flexible arrays."
+    },
+    {
+      "name": "union",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/aggregates",
+      "summary": "Build compound types with separate or overlapping members; includes tags, layout, tagged unions, and flexible arrays.",
+      "keywords": "Build compound types with separate or overlapping members; includes tags, layout, tagged unions, and flexible arrays."
+    },
+    {
+      "name": "enum",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/enums-bitfields",
+      "summary": "Name integer choices; learn enumerator ranges, enum type rules, and explicit input validation.",
+      "keywords": "Name integer choices; learn enumerator ranges, enum type rules, and explicit input validation."
+    },
+    {
+      "name": "if",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "else",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "switch",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "case",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "default",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "for",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "while",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "do",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "break",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "continue",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "goto",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "return",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Control flow",
+      "url": "/language/control-flow",
+      "summary": "Select branches, repeat work, label control paths, leave loops, or return from a function.",
+      "keywords": "Select branches, repeat work, label control paths, leave loops, or return from a function."
+    },
+    {
+      "name": "sizeof",
+      "since": "C90",
+      "kind": "Keyword",
+      "category": "Expressions",
+      "url": "/language/constants#sizeof-and-variable-length-types",
+      "summary": "Obtain a size_t byte count; understand unevaluated operands and runtime VLA sizes.",
+      "keywords": "Obtain a size_t byte count; understand unevaluated operands and runtime VLA sizes."
+    },
+    {
+      "name": "inline",
+      "since": "C99",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/modules#static-inline-is-the-simple-header-helper-pattern-c99",
+      "summary": "Specify inline definition rules without guaranteeing call substitution; prefer static inline for header helpers.",
+      "keywords": "Specify inline definition rules without guaranteeing call substitution; prefer static inline for header helpers."
+    },
+    {
+      "name": "restrict",
+      "since": "C99",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/qualifiers#restrict-an-aliasing-promise-c99",
+      "summary": "Make a block-scoped aliasing/access promise for modified objects; not a runtime overlap check.",
+      "keywords": "Make a block-scoped aliasing/access promise for modified objects; not a runtime overlap check."
+    },
+    {
+      "name": "_Bool",
+      "since": "C99",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/types",
+      "summary": "Boolean integer type storing zero or one; stdbool.h provides bool/true/false macros for C99.",
+      "keywords": "Boolean integer type storing zero or one; stdbool.h provides bool/true/false macros for C99."
+    },
+    {
+      "name": "_Complex",
+      "since": "C99",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/library/complex#complex-and-imaginary",
+      "summary": "C99 complex types and optional imaginary types; GCC does not implement the optional Annex G imaginary types.",
+      "keywords": "C99 complex types and optional imaginary types; GCC does not implement the optional Annex G imaginary types."
+    },
+    {
+      "name": "_Imaginary",
+      "since": "C99",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/library/complex#complex-and-imaginary",
+      "summary": "C99 complex types and optional imaginary types; GCC does not implement the optional Annex G imaginary types.",
+      "keywords": "C99 complex types and optional imaginary types; GCC does not implement the optional Annex G imaginary types."
+    },
+    {
+      "name": "+",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "-",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "*",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "/",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "%",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "++",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "--",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "==",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "!=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "<",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "<=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ">",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ">=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "&&",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "||",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "!",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "&",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "|",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "^",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "~",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "<<",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ">>",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "+=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "-=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "*=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "/=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "%=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "<<=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ">>=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "&=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "^=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "|=",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "?:",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ",",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "[]",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "()",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": ".",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "->",
+      "since": "C90",
+      "kind": "Operator",
+      "category": "Expressions",
+      "url": "/language/operators#complete-precedence-table",
+      "summary": "Expression operator: grouping, associativity, conversions, valid operands, and evaluation order must be considered separately. Some symbols have distinct unary and binary uses."
+    },
+    {
+      "name": "#include",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#define",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#undef",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#if",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#ifdef",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#ifndef",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#elif",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#else",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#endif",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#line",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#error",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "#pragma",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "# (null directive)",
+      "since": "C90",
+      "kind": "Directive",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#all-c99-directive-families",
+      "summary": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing.",
+      "keywords": "Preprocessing directive: include headers, define/undefine macros, select branches, report locations/errors, or request pragma processing."
+    },
+    {
+      "name": "# (stringizing)",
+      "since": "C90",
+      "kind": "Preprocessing operator",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#conditional-compilation-and-c99-features",
+      "summary": "Construct string literal tokens from macro arguments or paste tokens; expansion rules differ from ordinary argument substitution.",
+      "keywords": "Construct string literal tokens from macro arguments or paste tokens; expansion rules differ from ordinary argument substitution."
+    },
+    {
+      "name": "## (token pasting)",
+      "since": "C90",
+      "kind": "Preprocessing operator",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#conditional-compilation-and-c99-features",
+      "summary": "Construct string literal tokens from macro arguments or paste tokens; expansion rules differ from ordinary argument substitution.",
+      "keywords": "Construct string literal tokens from macro arguments or paste tokens; expansion rules differ from ordinary argument substitution."
+    },
+    {
+      "name": "_Pragma",
+      "since": "C99",
+      "kind": "Preprocessing operator",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#pragma-and-standard-floating-pragmas",
+      "summary": "Process a pragma from a string literal, including macro-generated requests; check actual GCC support.",
+      "keywords": "Process a pragma from a string literal, including macro-generated requests; check actual GCC support."
+    },
+    {
+      "name": "__STDC__",
+      "since": "C90",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Predefined macros describing source location, translation time, or conformance.",
+      "keywords": "Predefined macros describing source location, translation time, or conformance."
+    },
+    {
+      "name": "__FILE__",
+      "since": "C90",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Predefined macros describing source location, translation time, or conformance.",
+      "keywords": "Predefined macros describing source location, translation time, or conformance."
+    },
+    {
+      "name": "__LINE__",
+      "since": "C90",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Predefined macros describing source location, translation time, or conformance.",
+      "keywords": "Predefined macros describing source location, translation time, or conformance."
+    },
+    {
+      "name": "__DATE__",
+      "since": "C90",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Predefined macros describing source location, translation time, or conformance.",
+      "keywords": "Predefined macros describing source location, translation time, or conformance."
+    },
+    {
+      "name": "__TIME__",
+      "since": "C90",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Predefined macros describing source location, translation time, or conformance.",
+      "keywords": "Predefined macros describing source location, translation time, or conformance."
+    },
+    {
+      "name": "__STDC_VERSION__",
+      "since": "C95",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/gcc/standards#discover-the-selected-standard",
+      "summary": "Identify the selected C edition; it does not guarantee full library support.",
+      "keywords": "Identify the selected C edition; it does not guarantee full library support."
+    },
+    {
+      "name": "__STDC_HOSTED__",
+      "since": "C99",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#additional-predefined-environment-macros",
+      "summary": "Required/conditional environment macros advertising specified implementation properties.",
+      "keywords": "Required/conditional environment macros advertising specified implementation properties."
+    },
+    {
+      "name": "__STDC_IEC_559__",
+      "since": "C99",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#additional-predefined-environment-macros",
+      "summary": "Required/conditional environment macros advertising specified implementation properties.",
+      "keywords": "Required/conditional environment macros advertising specified implementation properties."
+    },
+    {
+      "name": "__STDC_IEC_559_COMPLEX__",
+      "since": "C99",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#additional-predefined-environment-macros",
+      "summary": "Required/conditional environment macros advertising specified implementation properties.",
+      "keywords": "Required/conditional environment macros advertising specified implementation properties."
+    },
+    {
+      "name": "__STDC_ISO_10646__",
+      "since": "C99",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#additional-predefined-environment-macros",
+      "summary": "Required/conditional environment macros advertising specified implementation properties.",
+      "keywords": "Required/conditional environment macros advertising specified implementation properties."
+    },
+    {
+      "name": "__VA_ARGS__",
+      "since": "C99",
+      "kind": "Predefined macro",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#a-complete-variadic-macro-example-c99",
+      "summary": "Expand the variable arguments of a C99 variadic macro.",
+      "keywords": "Expand the variable arguments of a C99 variadic macro."
+    },
+    {
+      "name": "__func__",
+      "since": "C99",
+      "kind": "Predefined identifier",
+      "category": "Functions & modules",
+      "url": "/language/preprocessor#useful-predefined-macros",
+      "summary": "Name the current function; this is a predefined identifier rather than a preprocessor macro.",
+      "keywords": "Name the current function; this is a predefined identifier rather than a preprocessor macro."
+    },
+    {
+      "name": "type aliases",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/typedef",
+      "summary": "Use typedef to name existing types without creating distinct incompatible types.",
+      "keywords": "Use typedef to name existing types without creating distinct incompatible types."
+    },
+    {
+      "name": "initialization",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/initialization",
+      "summary": "Set initial scalar/aggregate values; includes zero initialization, strings, nesting, and static storage restrictions.",
+      "keywords": "Set initial scalar/aggregate values; includes zero initialization, strings, nesting, and static storage restrictions."
+    },
+    {
+      "name": "designated initializers",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/initialization#designated-and-nested-initializers-c99",
+      "summary": "Initialize named members or indexed elements, including nested subobjects.",
+      "keywords": "Initialize named members or indexed elements, including nested subobjects."
+    },
+    {
+      "name": "compound literals",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/initialization#compound-literals-create-unnamed-objects-c99",
+      "summary": "Create unnamed objects with block or static storage duration and respect their lifetime.",
+      "keywords": "Create unnamed objects with block or static storage duration and respect their lifetime."
+    },
+    {
+      "name": "variable-length arrays",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/arrays#multidimensional-arrays-and-c99-vlas",
+      "summary": "Use runtime array bounds, multidimensional parameter types, and checked allocation alternatives.",
+      "keywords": "Use runtime array bounds, multidimensional parameter types, and checked allocation alternatives."
+    },
+    {
+      "name": "flexible array members",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/aggregates#flexible-array-example-a-single-owned-allocation",
+      "summary": "Store a trailing variable-size payload alongside a struct with checked allocation arithmetic.",
+      "keywords": "Store a trailing variable-size payload alongside a struct with checked allocation arithmetic."
+    },
+    {
+      "name": "bit-fields",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/enums-bitfields#define-bit-field-members-deliberately",
+      "summary": "Declare integer members with widths; understand promotions, representation, and address restrictions.",
+      "keywords": "Declare integer members with widths; understand promotions, representation, and address restrictions."
+    },
+    {
+      "name": "integer constant expressions",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Expressions",
+      "url": "/language/constants",
+      "summary": "Distinguish constant expressions from const-qualified objects and optimizer folding.",
+      "keywords": "Distinguish constant expressions from const-qualified objects and optimizer folding."
+    },
+    {
+      "name": "integer promotions",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Expressions",
+      "url": "/language/constants#promotions-happen-before-many-operations",
+      "summary": "Understand how small integer types become int or unsigned int before calculations.",
+      "keywords": "Understand how small integer types become int or unsigned int before calculations."
+    },
+    {
+      "name": "usual arithmetic conversions",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Expressions",
+      "url": "/language/constants#promotions-happen-before-many-operations",
+      "summary": "Determine arithmetic types when operands differ in rank, sign, or floating category.",
+      "keywords": "Determine arithmetic types when operands differ in rank, sign, or floating category."
+    },
+    {
+      "name": "lvalues",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Expressions",
+      "url": "/language/operators#lvalues-and-expressions-that-produce-a-value",
+      "summary": "Distinguish designating an object from producing a value and from being a modifiable assignment target.",
+      "keywords": "Distinguish designating an object from producing a value and from being a modifiable assignment target."
+    },
+    {
+      "name": "sequencing",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Expressions",
+      "url": "/language/operators#precedence-is-not-evaluation-order",
+      "summary": "Separate operator grouping from evaluation order and avoid unsequenced conflicting accesses.",
+      "keywords": "Separate operator grouping from evaluation order and avoid unsequenced conflicting accesses."
+    },
+    {
+      "name": "function pointers",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/language/functions#function-pointers-and-callbacks",
+      "summary": "Pass callbacks with compatible signatures and valid lifetimes.",
+      "keywords": "Pass callbacks with compatible signatures and valid lifetimes."
+    },
+    {
+      "name": "variadic functions",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/library/stdarg",
+      "summary": "Traverse promoted arguments with va_list, va_start, va_arg, va_end, and C99 va_copy.",
+      "keywords": "Traverse promoted arguments with va_list, va_start, va_arg, va_end, and C99 va_copy."
+    },
+    {
+      "name": "recursion",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/language/functions#a-bounded-recursive-function",
+      "summary": "Use a terminating case and explicit depth/result bounds.",
+      "keywords": "Use a terminating case and explicit depth/result bounds."
+    },
+    {
+      "name": "array parameter static",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/language/functions#array-parameter-contracts-c99",
+      "summary": "Promise a minimum accessible array length without implying a runtime check.",
+      "keywords": "Promise a minimum accessible array length without implying a runtime check."
+    },
+    {
+      "name": "opaque types",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/language/modules#a-complete-opaque-type-module",
+      "summary": "Expose pointers to incomplete structs while keeping layout private and ownership explicit.",
+      "keywords": "Expose pointers to incomplete structs while keeping layout private and ownership explicit."
+    },
+    {
+      "name": "scope",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/storage",
+      "summary": "Separate source-name visibility, entity identity, and object lifetime.",
+      "keywords": "Separate source-name visibility, entity identity, and object lifetime."
+    },
+    {
+      "name": "linkage",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/storage",
+      "summary": "Separate source-name visibility, entity identity, and object lifetime.",
+      "keywords": "Separate source-name visibility, entity identity, and object lifetime."
+    },
+    {
+      "name": "storage duration",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/storage",
+      "summary": "Separate source-name visibility, entity identity, and object lifetime.",
+      "keywords": "Separate source-name visibility, entity identity, and object lifetime."
+    },
+    {
+      "name": "strict aliasing",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/object-model",
+      "summary": "Access objects through permitted types and alignment; C99 makes effective-type rules more precise.",
+      "keywords": "Access objects through permitted types and alignment; C99 makes effective-type rules more precise."
+    },
+    {
+      "name": "alignment",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/object-model",
+      "summary": "Access objects through permitted types and alignment; C99 makes effective-type rules more precise.",
+      "keywords": "Access objects through permitted types and alignment; C99 makes effective-type rules more precise."
+    },
+    {
+      "name": "effective type",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Memory & lifetime",
+      "url": "/language/object-model",
+      "summary": "Reason about the effective type of declared and allocated objects under C99 access rules.",
+      "keywords": "Reason about the effective type of declared and allocated objects under C99 access rules."
+    },
+    {
+      "name": "compatible types",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Types & declarations",
+      "url": "/language/declarations#compatible-and-composite-types",
+      "summary": "Keep declarations of the same entity compatible; struct tags and translation units affect identity.",
+      "keywords": "Keep declarations of the same entity compatible; struct tags and translation units affect identity."
+    },
+    {
+      "name": "translation phases",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#translation-phases-why-source-order-can-surprise-you",
+      "summary": "Follow conceptual source mapping, line splicing, tokenization, macro processing, literal conversion, translation, and linking.",
+      "keywords": "Follow conceptual source mapping, line splicing, tokenization, macro processing, literal conversion, translation, and linking."
+    },
+    {
+      "name": "variadic macros",
+      "since": "C99",
+      "kind": "Feature",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#a-complete-variadic-macro-example-c99",
+      "summary": "Accept a variable preprocessing argument list; C99 has different empty-tail rules from GNU extensions and C23.",
+      "keywords": "Accept a variable preprocessing argument list; C99 has different empty-tail rules from GNU extensions and C23."
+    },
+    {
+      "name": "FENV_ACCESS",
+      "since": "C99",
+      "kind": "Pragma",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#pragma-and-standard-floating-pragmas",
+      "summary": "Standard floating/complex pragma requests; GCC implementation limitations are documented.",
+      "keywords": "Standard floating/complex pragma requests; GCC implementation limitations are documented."
+    },
+    {
+      "name": "FP_CONTRACT",
+      "since": "C99",
+      "kind": "Pragma",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#pragma-and-standard-floating-pragmas",
+      "summary": "Standard floating/complex pragma requests; GCC implementation limitations are documented.",
+      "keywords": "Standard floating/complex pragma requests; GCC implementation limitations are documented."
+    },
+    {
+      "name": "CX_LIMITED_RANGE",
+      "since": "C99",
+      "kind": "Pragma",
+      "category": "Preprocessing",
+      "url": "/language/preprocessor#pragma-and-standard-floating-pragmas",
+      "summary": "Standard floating/complex pragma requests; GCC implementation limitations are documented.",
+      "keywords": "Standard floating/complex pragma requests; GCC implementation limitations are documented."
+    },
+    {
+      "name": "_Generic",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#generic-selection-c11",
+      "summary": "C11 type-directed generic selection.",
+      "keywords": "C11 type-directed generic selection."
+    },
+    {
+      "name": "_Alignas",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#alignment-and-compile-time-checks-c11",
+      "summary": "C11 alignment request and type alignment inquiry.",
+      "keywords": "C11 alignment request and type alignment inquiry."
+    },
+    {
+      "name": "_Alignof",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#alignment-and-compile-time-checks-c11",
+      "summary": "C11 alignment request and type alignment inquiry.",
+      "keywords": "C11 alignment request and type alignment inquiry."
+    },
+    {
+      "name": "_Static_assert",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#alignment-and-compile-time-checks-c11",
+      "summary": "C11 compile-time assertion.",
+      "keywords": "C11 compile-time assertion."
+    },
+    {
+      "name": "_Atomic",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#atomics-and-the-memory-model-c11",
+      "summary": "C11 atomic types and synchronization semantics.",
+      "keywords": "C11 atomic types and synchronization semantics."
+    },
+    {
+      "name": "_Thread_local",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#threads-and-portability",
+      "summary": "C11 per-thread object storage.",
+      "keywords": "C11 per-thread object storage."
+    },
+    {
+      "name": "_Noreturn",
+      "since": "C11",
+      "kind": "Keyword",
+      "category": "Types & declarations",
+      "url": "/language/advanced#no-return-functions",
+      "summary": "C11 function specifier promising that control never returns normally to the caller.",
+      "keywords": "C11 function specifier promising that control never returns normally to the caller."
+    },
+    {
+      "name": "alignas",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "alignof",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "bool",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "false",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "true",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "static_assert",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "thread_local",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "typeof",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "typeof_unqual",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "auto (type inference)",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "constexpr",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "nullptr",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "_BitInt",
+      "since": "C23",
+      "kind": "Keyword / spelling",
+      "category": "Types & declarations",
+      "url": "/language/c23",
+      "summary": "C23 spelling or feature; read version-specific behavior rather than applying it to C99.",
+      "keywords": "C23 spelling or feature; read version-specific behavior rather than applying it to C99."
+    },
+    {
+      "name": "header files",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/multiple-files#create-the-public-header",
+      "summary": "Create a guarded .h interface with declarations, then define functions in a separately compiled .c file."
+    },
+    {
+      "name": "include guards",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/multiple-files#create-the-public-header",
+      "summary": "Prevent repeated header contents within one translation unit; guards do not fix duplicate external definitions across files."
+    },
+    {
+      "name": "multiple source files",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/multiple-files",
+      "summary": "Use a header, compile each source implementation, and link the resulting objects into one executable."
+    },
+    {
+      "name": "separate compilation",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/multiple-files#understand-separate-compilation",
+      "summary": "Compile .c files into object files with -c, then link the required objects together."
+    },
+    {
+      "name": "linking",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/multiple-files#understand-separate-compilation",
+      "summary": "Resolve references between object files and library inputs; distinguish linker failures from missing declarations."
+    },
+    {
+      "name": "project organization",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/project-layout",
+      "summary": "Separate public headers, private implementation files, generated outputs, and executable entry points."
+    },
+    {
+      "name": "circular includes",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/project-layout#break-circular-dependencies-by-separating-interfaces",
+      "summary": "Use appropriate forward declarations and smaller interfaces; include guards cannot complete an unknown by-value type."
+    },
+    {
+      "name": "public and private headers",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/project-layout#public-and-private-headers",
+      "summary": "Expose supported interfaces while keeping implementation details in private headers or source files."
+    },
+    {
+      "name": "self-contained headers",
+      "since": "C90",
+      "kind": "Feature",
+      "category": "Functions & modules",
+      "url": "/learn/project-layout#make-headers-self-contained",
+      "summary": "Include the declarations your header itself needs and test inclusion before unrelated headers."
+    }
+  ]
+}

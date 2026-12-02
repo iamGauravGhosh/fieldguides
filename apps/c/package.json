@@ -1,0 +1,21 @@
+{
+  "name": "@apps/c",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "fieldguide": { "language": "C", "port": 5173 },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1",
+    "check": "node scripts/check.mjs",
+    "check:theme": "node scripts/check-theme.mjs"
+  },
+  "devDependencies": {
+    "@packages/theme": "workspace:*",
+    "@tooling/vitepress": "workspace:*",
+    "@tooling/tsconfig": "workspace:*",
+    "vitepress": "catalog:app",
+    "vue": "catalog:app"
+  }
+}

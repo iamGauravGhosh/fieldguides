@@ -1,0 +1,138 @@
+{
+  "learn": [
+    [
+      "first-program",
+      "Your first program"
+    ],
+    [
+      "reading-docs",
+      "Read a reference page"
+    ],
+    [
+      "values-and-input",
+      "Values, input, and decisions"
+    ],
+    [
+      "collections",
+      "Work with collections"
+    ],
+    [
+      "ownership",
+      "Understand ownership"
+    ],
+    [
+      "multiple-files",
+      "Programs with multiple files"
+    ],
+    [
+      "best-practices",
+      "Best practices"
+    ],
+    [
+      "undefined-behavior",
+      "Undefined behavior"
+    ],
+    [
+      "glossary",
+      "Glossary"
+    ]
+  ],
+  "language": [
+    [
+      "types",
+      "Types and declarations"
+    ],
+    [
+      "initialization",
+      "Initialization and deduction"
+    ],
+    [
+      "operators",
+      "Operators and conversions"
+    ],
+    [
+      "control-flow",
+      "Decisions and loops"
+    ],
+    [
+      "functions",
+      "Functions and overloads"
+    ],
+    [
+      "references",
+      "References and pointers"
+    ],
+    [
+      "arrays",
+      "Arrays and strings"
+    ],
+    [
+      "scope",
+      "Scope, storage, and linkage"
+    ],
+    [
+      "classes",
+      "Classes and invariants"
+    ],
+    [
+      "special-members",
+      "Constructors, destructors, copy, and move"
+    ],
+    [
+      "inheritance",
+      "Inheritance and polymorphism"
+    ],
+    [
+      "operators-overloading",
+      "Operator overloading"
+    ],
+    [
+      "templates",
+      "Templates and specialization"
+    ],
+    [
+      "concepts",
+      "Concepts and constraints"
+    ],
+    [
+      "lambdas",
+      "Lambdas and callables"
+    ],
+    [
+      "constexpr",
+      "Compile-time programming"
+    ],
+    [
+      "exceptions",
+      "Exceptions and noexcept"
+    ],
+    [
+      "object-model",
+      "Lifetimes and the object model"
+    ],
+    [
+      "namespaces",
+      "Namespaces and name lookup"
+    ],
+    [
+      "preprocessor",
+      "Headers and preprocessing"
+    ],
+    [
+      "modules",
+      "Modules"
+    ],
+    [
+      "coroutines",
+      "Coroutines"
+    ],
+    [
+      "attributes",
+      "Attributes and diagnostics"
+    ],
+    [
+      "versions",
+      "C++98 through C++26"
+    ]
+  ]
+}

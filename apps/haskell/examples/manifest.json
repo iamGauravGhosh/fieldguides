@@ -1,0 +1,92 @@
+[
+  {
+    "page": "ghc/testing.md",
+    "fence": "Tests.hs",
+    "file": "examples/programs/Tests.hs"
+  },
+  {
+    "page": "ghc/cabal.md",
+    "fence": "src/Guide/Greeting.hs",
+    "file": "examples/hello-guide/src/Guide/Greeting.hs"
+  },
+  {
+    "page": "ghc/cabal.md",
+    "fence": "app/Main.hs",
+    "file": "examples/hello-guide/app/Main.hs"
+  },
+  {
+    "page": "ghc/cabal.md",
+    "fence": "test/Main.hs",
+    "file": "examples/hello-guide/test/Main.hs"
+  },
+  {
+    "page": "language/extensions.md",
+    "fence": "StrictSum.hs",
+    "file": "examples/programs/StrictSum.hs"
+  },
+  {
+    "page": "language/concurrency.md",
+    "fence": "Threads.hs",
+    "file": "examples/programs/Threads.hs"
+  },
+  {
+    "page": "language/ffi.md",
+    "fence": "CAbs.hs",
+    "file": "examples/programs/CAbs.hs"
+  },
+  {
+    "page": "language/exceptions.md",
+    "fence": "MissingFile.hs",
+    "file": "examples/programs/MissingFile.hs"
+  },
+  {
+    "page": "language/io.md",
+    "fence": "Echo.hs",
+    "file": "examples/programs/Echo.hs"
+  },
+  {
+    "page": "recipes/cli.md",
+    "fence": "Cli.hs",
+    "file": "examples/programs/Cli.hs"
+  },
+  {
+    "page": "recipes/file-summary.md",
+    "fence": "FileSummary.hs",
+    "file": "examples/programs/FileSummary.hs"
+  },
+  {
+    "page": "recipes/word-frequency.md",
+    "fence": "WordFrequency.hs",
+    "file": "examples/programs/WordFrequency.hs"
+  },
+  {
+    "page": "recipes/parse-input.md",
+    "fence": "ParseInput.hs",
+    "file": "examples/programs/ParseInput.hs"
+  },
+  {
+    "page": "recipes/sort-records.md",
+    "fence": "SortRecords.hs",
+    "file": "examples/programs/SortRecords.hs"
+  },
+  {
+    "page": "recipes/optional-workflow.md",
+    "fence": "OptionalWorkflow.hs",
+    "file": "examples/programs/OptionalWorkflow.hs"
+  },
+  {
+    "page": "learn/multiple-modules.md",
+    "fence": "Guide/Stats.hs",
+    "file": "examples/multi-module/Guide/Stats.hs"
+  },
+  {
+    "page": "learn/multiple-modules.md",
+    "fence": "Main.hs",
+    "file": "examples/multi-module/Main.hs"
+  },
+  {
+    "page": "learn/first-program.md",
+    "fence": "Hello.hs",
+    "file": "examples/programs/Hello.hs"
+  }
+]

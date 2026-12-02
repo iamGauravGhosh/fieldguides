@@ -1,0 +1,1610 @@
+[
+  {
+    "name": "bool",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "char",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "char8_t",
+    "since": "C++20",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "char16_t",
+    "since": "C++11",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "char32_t",
+    "since": "C++11",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "wchar_t",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "short",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "int",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "long",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "signed",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "unsigned",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "float",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "double",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "void",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "const",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "volatile",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "enum",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "using",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "typedef",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "auto",
+    "since": "C++11",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "decltype",
+    "since": "C++11",
+    "category": "Types & values",
+    "summary": "A type describes the values an object can hold and the operations you can perform on it.",
+    "url": "/language/types",
+    "kind": "Feature"
+  },
+  {
+    "name": "initialization",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "Initialization gives an object its first value. Assignment changes an already existing object.",
+    "url": "/language/initialization",
+    "kind": "Feature"
+  },
+  {
+    "name": "aggregate",
+    "since": "C++98",
+    "category": "Types & values",
+    "summary": "Initialization gives an object its first value. Assignment changes an already existing object.",
+    "url": "/language/initialization",
+    "kind": "Feature"
+  },
+  {
+    "name": "designated initializers",
+    "since": "C++20",
+    "category": "Types & values",
+    "summary": "Initialization gives an object its first value. Assignment changes an already existing object.",
+    "url": "/language/initialization",
+    "kind": "Feature"
+  },
+  {
+    "name": "structured bindings",
+    "since": "C++17",
+    "category": "Types & values",
+    "summary": "Initialization gives an object its first value. Assignment changes an already existing object.",
+    "url": "/language/initialization",
+    "kind": "Feature"
+  },
+  {
+    "name": "class template argument deduction",
+    "since": "C++17",
+    "category": "Types & values",
+    "summary": "Initialization gives an object its first value. Assignment changes an already existing object.",
+    "url": "/language/initialization",
+    "kind": "Feature"
+  },
+  {
+    "name": "operators",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "static_cast",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "dynamic_cast",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "const_cast",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "reinterpret_cast",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "sizeof",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "alignof",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "typeid",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "and",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "or",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "not",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "bitand",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "bitor",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "xor",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "compl",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "and_eq",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "or_eq",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "xor_eq",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "not_eq",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Operators combine values into expressions. Conversions adapt a value from one type to another.",
+    "url": "/language/operators",
+    "kind": "Feature"
+  },
+  {
+    "name": "if",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "else",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "switch",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "case",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "default",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "for",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "while",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "do",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "break",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "continue",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "goto",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "return",
+    "since": "C++98",
+    "category": "Expressions & control",
+    "summary": "Control flow chooses which statements execute and how often.",
+    "url": "/language/control-flow",
+    "kind": "Feature"
+  },
+  {
+    "name": "functions",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "overloading",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "default arguments",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "function pointers",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "recursion",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "trailing return types",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A function packages an operation behind a name, parameters, and a return type.",
+    "url": "/language/functions",
+    "kind": "Feature"
+  },
+  {
+    "name": "references",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "pointers",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "nullptr",
+    "since": "C++11",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "lvalue references",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "rvalue references",
+    "since": "C++11",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "const pointers",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "A reference aliases an object. A pointer is a value that may identify an object or be null.",
+    "url": "/language/references",
+    "kind": "Feature"
+  },
+  {
+    "name": "arrays",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "An array contains contiguous elements. A string is an owning sequence of characters.",
+    "url": "/language/arrays",
+    "kind": "Feature"
+  },
+  {
+    "name": "string literals",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "An array contains contiguous elements. A string is an owning sequence of characters.",
+    "url": "/language/arrays",
+    "kind": "Feature"
+  },
+  {
+    "name": "raw string literals",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "An array contains contiguous elements. A string is an owning sequence of characters.",
+    "url": "/language/arrays",
+    "kind": "Feature"
+  },
+  {
+    "name": "escape sequences",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "An array contains contiguous elements. A string is an owning sequence of characters.",
+    "url": "/language/arrays",
+    "kind": "Feature"
+  },
+  {
+    "name": "UTF-8",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "An array contains contiguous elements. A string is an owning sequence of characters.",
+    "url": "/language/arrays",
+    "kind": "Feature"
+  },
+  {
+    "name": "scope",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "static",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "extern",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "thread_local",
+    "since": "C++11",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "inline",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "mutable",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "storage duration",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "linkage",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "ODR",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Scope controls where a name can be used. Storage duration and lifetime control how long its object exists.",
+    "url": "/language/scope",
+    "kind": "Feature"
+  },
+  {
+    "name": "class",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "struct",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "public",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "private",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "protected",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "this",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "friend",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "member functions",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "invariants",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "A class groups data with operations that keep that data meaningful.",
+    "url": "/language/classes",
+    "kind": "Feature"
+  },
+  {
+    "name": "constructors",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "destructors",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "copy constructor",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "move constructor",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "copy assignment",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "move assignment",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "delete",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "explicit",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "std::move",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "rule of zero",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Copying creates an independent value. Moving lets a destination take resources that a source no longer needs.",
+    "url": "/language/special-members",
+    "kind": "Feature"
+  },
+  {
+    "name": "inheritance",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "virtual",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "override",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "final",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "abstract classes",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "multiple inheritance",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "virtual inheritance",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "object slicing",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "Inheritance models an interface relationship. Virtual functions select behavior from the runtime type of an object.",
+    "url": "/language/inheritance",
+    "kind": "Feature"
+  },
+  {
+    "name": "operator",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "operator overloading",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "spaceship operator",
+    "since": "C++20",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "operator<=>",
+    "since": "C++20",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "conversion functions",
+    "since": "C++98",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "user-defined literals",
+    "since": "C++11",
+    "category": "Classes & design",
+    "summary": "An overloaded operator lets a user-defined type support familiar expression syntax.",
+    "url": "/language/operators-overloading",
+    "kind": "Feature"
+  },
+  {
+    "name": "template",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "typename",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "specialization",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "parameter packs",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "fold expressions",
+    "since": "C++17",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "forwarding references",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "SFINAE",
+    "since": "C++98",
+    "category": "Functions & generic code",
+    "summary": "A template describes a family of functions, classes, or variables parameterized by types or compile-time values.",
+    "url": "/language/templates",
+    "kind": "Feature"
+  },
+  {
+    "name": "concept",
+    "since": "C++20",
+    "category": "Functions & generic code",
+    "summary": "A concept names a requirement on template arguments so errors can be reported at the interface.",
+    "url": "/language/concepts",
+    "kind": "Feature"
+  },
+  {
+    "name": "requires",
+    "since": "C++20",
+    "category": "Functions & generic code",
+    "summary": "A concept names a requirement on template arguments so errors can be reported at the interface.",
+    "url": "/language/concepts",
+    "kind": "Feature"
+  },
+  {
+    "name": "requires expressions",
+    "since": "C++20",
+    "category": "Functions & generic code",
+    "summary": "A concept names a requirement on template arguments so errors can be reported at the interface.",
+    "url": "/language/concepts",
+    "kind": "Feature"
+  },
+  {
+    "name": "constraints",
+    "since": "C++20",
+    "category": "Functions & generic code",
+    "summary": "A concept names a requirement on template arguments so errors can be reported at the interface.",
+    "url": "/language/concepts",
+    "kind": "Feature"
+  },
+  {
+    "name": "abbreviated function templates",
+    "since": "C++20",
+    "category": "Functions & generic code",
+    "summary": "A concept names a requirement on template arguments so errors can be reported at the interface.",
+    "url": "/language/concepts",
+    "kind": "Feature"
+  },
+  {
+    "name": "lambdas",
+    "since": "C++11",
+    "category": "Functions & generic code",
+    "summary": "A lambda creates a small function object at the point where you need behavior.",
+    "url": "/language/lambdas",
+    "kind": "Feature"
+  },
+  {
+    "name": "lambda captures",
+    "since": "C++11",
+    "category": "Functions & generic code",
+    "summary": "A lambda creates a small function object at the point where you need behavior.",
+    "url": "/language/lambdas",
+    "kind": "Feature"
+  },
+  {
+    "name": "generic lambdas",
+    "since": "C++11",
+    "category": "Functions & generic code",
+    "summary": "A lambda creates a small function object at the point where you need behavior.",
+    "url": "/language/lambdas",
+    "kind": "Feature"
+  },
+  {
+    "name": "mutable lambdas",
+    "since": "C++11",
+    "category": "Functions & generic code",
+    "summary": "A lambda creates a small function object at the point where you need behavior.",
+    "url": "/language/lambdas",
+    "kind": "Feature"
+  },
+  {
+    "name": "constexpr",
+    "since": "C++11",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "consteval",
+    "since": "C++20",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "constinit",
+    "since": "C++20",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "static_assert",
+    "since": "C++11",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "if constexpr",
+    "since": "C++17",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "if consteval",
+    "since": "C++23",
+    "category": "Compile time",
+    "summary": "A constant expression can be evaluated during translation. Compile-time checks catch some errors before the program runs.",
+    "url": "/language/constexpr",
+    "kind": "Feature"
+  },
+  {
+    "name": "try",
+    "since": "C++98",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "catch",
+    "since": "C++98",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "throw",
+    "since": "C++98",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "noexcept",
+    "since": "C++11",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "exception safety",
+    "since": "C++98",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "stack unwinding",
+    "since": "C++98",
+    "category": "Errors & diagnostics",
+    "summary": "An exception reports a failure by transferring control to a matching handler while automatic objects are cleaned up.",
+    "url": "/language/exceptions",
+    "kind": "Feature"
+  },
+  {
+    "name": "object lifetime",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "alignment",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "strict aliasing",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "union",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "new",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "placement new",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "temporary lifetime",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "value categories",
+    "since": "C++98",
+    "category": "Memory & lifetime",
+    "summary": "Storage is memory; an object is a typed entity whose lifetime has begun in that storage.",
+    "url": "/language/object-model",
+    "kind": "Feature"
+  },
+  {
+    "name": "namespace",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "using declarations",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "using directives",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "ADL",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "unnamed namespace",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "inline namespace",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Namespaces prevent unrelated components from competing for the same names.",
+    "url": "/language/namespaces",
+    "kind": "Feature"
+  },
+  {
+    "name": "#include",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#define",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#undef",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#if",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#ifdef",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#ifndef",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#elif",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#else",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#endif",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#error",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#line",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#pragma",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#elifdef",
+    "since": "C++23",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#elifndef",
+    "since": "C++23",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "#warning",
+    "since": "C++23",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "__has_include",
+    "since": "C++17",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "__FILE__",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "__LINE__",
+    "since": "C++98",
+    "category": "Program structure",
+    "summary": "Preprocessing handles includes and conditional source before the compiler checks C++ types.",
+    "url": "/language/preprocessor",
+    "kind": "Feature"
+  },
+  {
+    "name": "attributes",
+    "since": "C++11",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "nodiscard",
+    "since": "C++17",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "maybe_unused",
+    "since": "C++17",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "deprecated",
+    "since": "C++14",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "fallthrough",
+    "since": "C++17",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "likely",
+    "since": "C++20",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "unlikely",
+    "since": "C++20",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "no_unique_address",
+    "since": "C++20",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "alignas",
+    "since": "C++11",
+    "category": "Errors & diagnostics",
+    "summary": "Attributes communicate intent to the compiler while keeping declarations readable.",
+    "url": "/language/attributes",
+    "kind": "Feature"
+  },
+  {
+    "name": "co_await",
+    "since": "C++20",
+    "category": "Coroutines",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for co_await.",
+    "url": "/language/coroutines"
+  },
+  {
+    "name": "co_return",
+    "since": "C++20",
+    "category": "Coroutines",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for co_return.",
+    "url": "/language/coroutines"
+  },
+  {
+    "name": "co_yield",
+    "since": "C++20",
+    "category": "Coroutines",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for co_yield.",
+    "url": "/language/coroutines"
+  },
+  {
+    "name": "module",
+    "since": "C++20",
+    "category": "Program structure",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for module.",
+    "url": "/language/modules"
+  },
+  {
+    "name": "import",
+    "since": "C++20",
+    "category": "Program structure",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for import.",
+    "url": "/language/modules"
+  },
+  {
+    "name": "export",
+    "since": "C++98",
+    "category": "Program structure",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for export.",
+    "url": "/language/modules"
+  },
+  {
+    "name": "asm",
+    "since": "C++98",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for asm.",
+    "url": "/language/declarations"
+  },
+  {
+    "name": "register",
+    "since": "C++98",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for register.",
+    "url": "/language/declarations"
+  },
+  {
+    "name": "true",
+    "since": "C++98",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for true.",
+    "url": "/language/types"
+  },
+  {
+    "name": "false",
+    "since": "C++98",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for false.",
+    "url": "/language/types"
+  },
+  {
+    "name": "explicit object parameters",
+    "since": "C++23",
+    "category": "Edition changes",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for explicit object parameters.",
+    "url": "/language/cpp23"
+  },
+  {
+    "name": "auto(x)",
+    "since": "C++23",
+    "category": "Edition changes",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for auto(x).",
+    "url": "/language/cpp23"
+  },
+  {
+    "name": "bit fields",
+    "since": "C++98",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for bit fields.",
+    "url": "/language/declarations"
+  },
+  {
+    "name": "variable templates",
+    "since": "C++14",
+    "category": "Functions & generic code",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for variable templates.",
+    "url": "/language/templates"
+  },
+  {
+    "name": "alias templates",
+    "since": "C++11",
+    "category": "Functions & generic code",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for alias templates.",
+    "url": "/language/templates"
+  },
+  {
+    "name": "deduction guides",
+    "since": "C++17",
+    "category": "Types & values",
+    "kind": "Feature",
+    "summary": "Rules and practical examples for deduction guides.",
+    "url": "/language/initialization"
+  }
+]

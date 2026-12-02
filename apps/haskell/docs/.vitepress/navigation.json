@@ -1,0 +1,182 @@
+{
+  "learn": [
+    {
+      "text": "Learning path",
+      "link": "/learn/"
+    },
+    {
+      "text": "First program",
+      "link": "/learn/first-program"
+    },
+    {
+      "text": "Reading types",
+      "link": "/learn/reading-types"
+    },
+    {
+      "text": "Multiple modules",
+      "link": "/learn/multiple-modules"
+    },
+    {
+      "text": "Best practices",
+      "link": "/learn/best-practices"
+    },
+    {
+      "text": "Compiler errors",
+      "link": "/learn/errors"
+    },
+    {
+      "text": "Glossary",
+      "link": "/learn/glossary"
+    }
+  ],
+  "language": [
+    {
+      "text": "Feature map",
+      "link": "/language/"
+    },
+    {
+      "text": "Syntax & layout",
+      "link": "/language/syntax"
+    },
+    {
+      "text": "Types & inference",
+      "link": "/language/types"
+    },
+    {
+      "text": "Operators",
+      "link": "/language/operators"
+    },
+    {
+      "text": "Functions",
+      "link": "/language/functions"
+    },
+    {
+      "text": "Pattern matching",
+      "link": "/language/pattern-matching"
+    },
+    {
+      "text": "Lists & tuples",
+      "link": "/language/lists"
+    },
+    {
+      "text": "Data types & records",
+      "link": "/language/data-types"
+    },
+    {
+      "text": "Type classes",
+      "link": "/language/type-classes"
+    },
+    {
+      "text": "Recursion",
+      "link": "/language/recursion"
+    },
+    {
+      "text": "Laziness & strictness",
+      "link": "/language/laziness"
+    },
+    {
+      "text": "Maybe & Either",
+      "link": "/language/errors"
+    },
+    {
+      "text": "IO & do notation",
+      "link": "/language/io"
+    },
+    {
+      "text": "Functor, Applicative, Monad",
+      "link": "/language/effects"
+    },
+    {
+      "text": "Folds & traversals",
+      "link": "/language/folds"
+    },
+    {
+      "text": "Modules",
+      "link": "/language/modules"
+    },
+    {
+      "text": "Declarations & defaults",
+      "link": "/language/declarations"
+    },
+    {
+      "text": "Exceptions",
+      "link": "/language/exceptions"
+    },
+    {
+      "text": "Foreign interface",
+      "link": "/language/ffi"
+    },
+    {
+      "text": "GHC extensions",
+      "link": "/language/extensions"
+    },
+    {
+      "text": "Concurrency",
+      "link": "/language/concurrency"
+    },
+    {
+      "text": "Keyword index",
+      "link": "/language/symbols"
+    }
+  ],
+  "ghc": [
+    {
+      "text": "Toolchain overview",
+      "link": "/ghc/"
+    },
+    {
+      "text": "Compiler & warnings",
+      "link": "/ghc/compiler"
+    },
+    {
+      "text": "GHCi",
+      "link": "/ghc/ghci"
+    },
+    {
+      "text": "Cabal projects",
+      "link": "/ghc/cabal"
+    },
+    {
+      "text": "Packages & versions",
+      "link": "/ghc/packages"
+    },
+    {
+      "text": "Testing",
+      "link": "/ghc/testing"
+    },
+    {
+      "text": "Performance",
+      "link": "/ghc/performance"
+    }
+  ],
+  "recipes": [
+    {
+      "text": "All recipes",
+      "link": "/recipes/"
+    },
+    {
+      "text": "Parse input",
+      "link": "/recipes/parse-input"
+    },
+    {
+      "text": "Summarize a file",
+      "link": "/recipes/file-summary"
+    },
+    {
+      "text": "Sort records",
+      "link": "/recipes/sort-records"
+    },
+    {
+      "text": "Word frequency",
+      "link": "/recipes/word-frequency"
+    },
+    {
+      "text": "Command-line arguments",
+      "link": "/recipes/cli"
+    },
+    {
+      "text": "Optional workflows",
+      "link": "/recipes/optional-workflow"
+    }
+  ]
+}

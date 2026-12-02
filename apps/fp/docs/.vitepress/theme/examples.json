@@ -1,0 +1,149 @@
+{
+  "languages": [
+    {
+      "id": "c",
+      "name": "C",
+      "fence": "c",
+      "file": "main.c",
+      "baseline": "C99",
+      "command": "gcc -std=c99 -Wall -Wextra -pedantic main.c -o demo && ./demo"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "fence": "cpp",
+      "file": "main.cpp",
+      "baseline": "C++20",
+      "command": "g++ -std=c++20 -Wall -Wextra -pedantic main.cpp -o demo && ./demo"
+    },
+    {
+      "id": "haskell",
+      "name": "Haskell",
+      "fence": "haskell",
+      "file": "Main.hs",
+      "baseline": "Haskell 2010",
+      "command": "runghc -XHaskell2010 Main.hs"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "fence": "python",
+      "file": "main.py",
+      "baseline": "Python 3.12+",
+      "command": "python3 main.py"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "fence": "ts",
+      "file": "main.ts",
+      "baseline": "TypeScript 5.9+ / ES2020",
+      "command": "pnpm exec tsc --strict --target ES2020 --module commonjs main.ts --outDir out && node out/main.js"
+    }
+  ],
+  "examples": [
+    {
+      "id": "pipeline",
+      "title": "Filter, map, fold",
+      "summary": "Keep the even numbers, square them, then add the results.",
+      "output": "56",
+      "notes": {
+        "c": "Local accumulation is an implementation detail: the caller\u2019s array is unchanged. This small example assumes the squares and total fit in int.",
+        "cpp": "Views are lazy and refer to values, which outlives the traversal. accumulate starts at zero, including for an empty range.",
+        "haskell": "Composition reads right to left: filter, then map, then sum. Integer avoids fixed-width overflow here.",
+        "python": "The generator feeds sum one value at a time. Python integers can grow; an exhausted iterator cannot be reused.",
+        "typescript": "filter and map allocate arrays. readonly prevents writes through this type; it does not freeze the input at runtime. Numbers here are small exact integers."
+      },
+      "sources": {
+        "c": "#include <stddef.h>\n#include <stdio.h>\n\n/* A fused pipeline; input is read-only through this pointer. */\nstatic int sum_even_squares(const int *values, size_t count) {\n    int total = 0;\n    for (size_t i = 0; i < count; ++i) {\n        if (values[i] % 2 == 0) total += values[i] * values[i];\n    }\n    return total;\n}\n\nint main(void) {\n    const int values[] = {1, 2, 3, 4, 5, 6};\n    printf(\"%d\\n\", sum_even_squares(values, 6));\n    return 0;\n}\n",
+        "cpp": "#include <iostream>\n#include <numeric>\n#include <ranges>\n#include <vector>\n\nint main() {\n    const std::vector<int> values{1, 2, 3, 4, 5, 6};\n    auto squares = values\n        | std::views::filter([](int n) { return n % 2 == 0; })\n        | std::views::transform([](int n) { return n * n; });\n    std::cout << std::accumulate(squares.begin(), squares.end(), 0) << '\\n';\n}\n",
+        "haskell": "module Main where\n\nsumEvenSquares :: [Integer] -> Integer\nsumEvenSquares = sum . map (\\n -> n * n) . filter even\n\nmain :: IO ()\nmain = print (sumEvenSquares [1, 2, 3, 4, 5, 6])\n",
+        "python": "def sum_even_squares(values):\n    return sum(n * n for n in values if n % 2 == 0)\n\nprint(sum_even_squares((1, 2, 3, 4, 5, 6)))\n",
+        "typescript": "function sumEvenSquares(values: readonly number[]): number {\n  return values\n    .filter(n => n % 2 === 0)\n    .map(n => n * n)\n    .reduce((total, n) => total + n, 0);\n}\n\nconsole.log(sumEvenSquares([1, 2, 3, 4, 5, 6]));\n"
+      }
+    },
+    {
+      "id": "composition",
+      "title": "Compose small functions",
+      "summary": "Apply double, then add three. Make the order explicit.",
+      "output": "13",
+      "notes": {
+        "c": "C99 function pointers do not capture an environment. This then applies the functions immediately; it does not return a closure.",
+        "cpp": "The returned lambda captures both functions by value. A captured reference would require more care about lifetimes.",
+        "haskell": "g . f means run f first, then g. Function application has no parentheses requirement: calculate 5.",
+        "python": "The closure keeps references to its captured functions. A closure can capture mutable state, so it is not automatically pure.",
+        "typescript": "The generic middle type B connects the output of the first function to the input of the second."
+      },
+      "sources": {
+        "c": "#include <stdio.h>\n\ntypedef int (*IntFn)(int);\nstatic int twice(int n) { return n * 2; }\nstatic int add_three(int n) { return n + 3; }\nstatic int then(IntFn first, IntFn second, int value) {\n    return second(first(value));\n}\n\nint main(void) {\n    printf(\"%d\\n\", then(twice, add_three, 5));\n    return 0;\n}\n",
+        "cpp": "#include <iostream>\n\ntemplate<class F, class G>\nauto then(F first, G second) {\n    return [first, second](auto value) { return second(first(value)); };\n}\n\nint main() {\n    const auto calculate = then([](int n) { return n * 2; },\n                                [](int n) { return n + 3; });\n    std::cout << calculate(5) << '\\n';\n}\n",
+        "haskell": "module Main where\n\ntwice :: Integer -> Integer\ntwice n = n * 2\n\naddThree :: Integer -> Integer\naddThree n = n + 3\n\ncalculate :: Integer -> Integer\ncalculate = addThree . twice\n\nmain :: IO ()\nmain = print (calculate 5)\n",
+        "python": "def then(first, second):\n    return lambda value: second(first(value))\n\ncalculate = then(lambda n: n * 2, lambda n: n + 3)\nprint(calculate(5))\n",
+        "typescript": "function then<A, B, C>(first: (a: A) => B, second: (b: B) => C) {\n  return (value: A): C => second(first(value));\n}\n\nconst calculate = then((n: number) => n * 2, (n: number) => n + 3);\nconsole.log(calculate(5));\n"
+      }
+    },
+    {
+      "id": "updates",
+      "title": "Update without mutation",
+      "summary": "Return a new point while keeping the original value available.",
+      "output": "3 8",
+      "notes": {
+        "c": "Struct passing copies these integer fields. Pointer fields would still refer to shared objects; this is not a deep-copy mechanism.",
+        "cpp": "Value semantics work well for small records. Copying a large container has a cost; choose a suitable data structure.",
+        "haskell": "Record update constructs a new value. The original Point remains usable.",
+        "python": "frozen=True blocks ordinary field assignment. It is shallow: a list field could still be changed.",
+        "typescript": "Object spread is shallow and Readonly is a compile-time constraint. Nested objects may still be shared."
+      },
+      "sources": {
+        "c": "#include <stdio.h>\n\ntypedef struct { int x; int y; } Point;\nstatic Point move_x(Point point, int distance) {\n    point.x += distance; /* Only the local value copy changes. */\n    return point;\n}\n\nint main(void) {\n    const Point original = {3, 4};\n    const Point moved = move_x(original, 5);\n    printf(\"%d %d\\n\", original.x, moved.x);\n    return 0;\n}\n",
+        "cpp": "#include <iostream>\n\nstruct Point { int x; int y; };\nPoint move_x(Point point, int distance) {\n    point.x += distance;\n    return point;\n}\n\nint main() {\n    const Point original{3, 4};\n    const auto moved = move_x(original, 5);\n    std::cout << original.x << ' ' << moved.x << '\\n';\n}\n",
+        "haskell": "module Main where\n\ndata Point = Point { x :: Integer, y :: Integer }\n\nmoveX :: Point -> Integer -> Point\nmoveX point distance = point { x = x point + distance }\n\nmain :: IO ()\nmain = do\n    let original = Point 3 4\n        moved = moveX original 5\n    putStrLn (show (x original) ++ \" \" ++ show (x moved))\n",
+        "python": "from dataclasses import dataclass, replace\n\n@dataclass(frozen=True)\nclass Point:\n    x: int\n    y: int\n\ndef move_x(point, distance):\n    return replace(point, x=point.x + distance)\n\noriginal = Point(3, 4)\nmoved = move_x(original, 5)\nprint(original.x, moved.x)\n",
+        "typescript": "type Point = Readonly<{ x: number; y: number }>;\n\nfunction moveX(point: Point, distance: number): Point {\n  return { ...point, x: point.x + distance };\n}\n\nconst original: Point = { x: 3, y: 4 };\nconst moved = moveX(original, 5);\nconsole.log(original.x, moved.x);\n"
+      }
+    },
+    {
+      "id": "errors",
+      "title": "Make failure a value",
+      "summary": "Divide only when the denominator is nonzero; represent the missing answer.",
+      "output": "5\nno result",
+      "notes": {
+        "c": "Check ok before reading value as an answer. The status and payload are separate fields, so discipline is still required.",
+        "cpp": "optional expresses presence or absence; it carries no explanation. Check before dereferencing.",
+        "haskell": "Maybe names the two cases. Printing Double values retains the decimal point, so the successful result is displayed as 5.0.",
+        "python": "Use is None rather than a truthiness check: zero is a valid quotient.",
+        "typescript": "Checking ok narrows the union to the matching payload. The error branch can carry a useful message."
+      },
+      "sources": {
+        "c": "#include <stdbool.h>\n#include <stdio.h>\n\ntypedef struct { bool ok; double value; } Result;\nstatic Result divide(double a, double b) {\n    if (b == 0.0) return (Result){false, 0.0};\n    return (Result){true, a / b};\n}\nstatic void display(Result result) {\n    if (result.ok) printf(\"%g\\n\", result.value);\n    else puts(\"no result\");\n}\nint main(void) {\n    display(divide(10.0, 2.0));\n    display(divide(10.0, 0.0));\n    return 0;\n}\n",
+        "cpp": "#include <iostream>\n#include <optional>\n\nstd::optional<double> divide(double a, double b) {\n    if (b == 0.0) return std::nullopt;\n    return a / b;\n}\nvoid display(std::optional<double> result) {\n    if (result) std::cout << *result << '\\n';\n    else std::cout << \"no result\\n\";\n}\nint main() {\n    display(divide(10.0, 2.0));\n    display(divide(10.0, 0.0));\n}\n",
+        "haskell": "module Main where\n\ndivide :: Double -> Double -> Maybe Double\ndivide _ 0 = Nothing\ndivide a b = Just (a / b)\n\ndisplay :: Maybe Double -> IO ()\ndisplay Nothing = putStrLn \"no result\"\ndisplay (Just value) = print value\n\nmain :: IO ()\nmain = do\n    display (divide 10 2)\n    display (divide 10 0)\n",
+        "python": "def divide(a, b):\n    return None if b == 0 else a / b\n\ndef display(result):\n    if result is None:\n        print(\"no result\")\n    else:\n        print(f\"{result:g}\")\n\ndisplay(divide(10.0, 2.0))\ndisplay(divide(10.0, 0.0))\n",
+        "typescript": "type Result<T> = { ok: true; value: T } | { ok: false; error: string };\n\nfunction divide(a: number, b: number): Result<number> {\n  return b === 0 ? { ok: false, error: \"no result\" }\n                 : { ok: true, value: a / b };\n}\nfunction display(result: Result<number>): void {\n  console.log(result.ok ? result.value : result.error);\n}\ndisplay(divide(10, 2));\ndisplay(divide(10, 0));\n"
+      },
+      "outputs": {
+        "haskell": "5.0\nno result"
+      }
+    },
+    {
+      "id": "recursion",
+      "title": "Recur over a smaller problem",
+      "summary": "Compute a greatest common divisor with Euclid\u2019s algorithm.",
+      "output": "6",
+      "notes": {
+        "c": "The positive remainder is smaller than b, so the recursion reaches zero. Tail-call elimination is not guaranteed.",
+        "cpp": "The standard library also has std::gcd in <numeric>. This version exposes the recursive steps for teaching.",
+        "haskell": "Pattern matching puts the base case first. The Prelude already provides gcd.",
+        "python": "Python does not eliminate tail calls. A loop is appropriate when recursion depth could be large.",
+        "typescript": "JavaScript runtimes do not offer portable tail-call elimination. Use a loop for unbounded iteration."
+      },
+      "sources": {
+        "c": "#include <stdio.h>\n\n/* Inputs must be nonnegative; both zero returns zero. */\nstatic int gcd(int a, int b) {\n    return b == 0 ? a : gcd(b, a % b);\n}\nint main(void) {\n    printf(\"%d\\n\", gcd(48, 18));\n    return 0;\n}\n",
+        "cpp": "#include <iostream>\n\n// Inputs must be nonnegative; both zero returns zero.\nint gcd(int a, int b) {\n    return b == 0 ? a : gcd(b, a % b);\n}\nint main() {\n    std::cout << gcd(48, 18) << '\\n';\n}\n",
+        "haskell": "module Main where\n\n-- Nonnegative inputs; both zero returns zero.\ngreatestCommonDivisor :: Integer -> Integer -> Integer\ngreatestCommonDivisor a 0 = a\ngreatestCommonDivisor a b = greatestCommonDivisor b (a `mod` b)\n\nmain :: IO ()\nmain = print (greatestCommonDivisor 48 18)\n",
+        "python": "# Inputs must be nonnegative; both zero returns zero.\ndef gcd(a, b):\n    return a if b == 0 else gcd(b, a % b)\n\nprint(gcd(48, 18))\n",
+        "typescript": "// Inputs must be nonnegative safe integers; both zero returns zero.\nfunction gcd(a: number, b: number): number {\n  return b === 0 ? a : gcd(b, a % b);\n}\n\nconsole.log(gcd(48, 18));\n"
+      }
+    }
+  ]
+}
